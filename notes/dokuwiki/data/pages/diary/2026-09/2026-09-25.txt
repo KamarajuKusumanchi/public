@@ -1,0 +1,33 @@
+==== 2026-09-25 ====
+reading journal:
+  * https://finance.yahoo.com/quote/COST/earnings/COST-Q4-2026-earnings_call-682005.html?action=scout - Costco Wholesale Corporation (COST) Q4 FY2026 earnings call transcript
+    * RX mobile pay ahead and pickup lockers
+    * Medicare maximum fair price
+    * partnership with SCAN Health Plan to develop Medicare Advantage benefits
+    * One of those members booked a 154-night cruise on Regent Seven Seas at a cost of over \$218,000. This member will receive an \$8,800 shop card as they conclude their cruise.
+    * 355,000 employees worldwide
+    * IEEPA tariff refunds
+    * executive members generally renew at a higher rate than Gold Star members
+    * For FY 2027, we are planning approximately \$7.5 billion in capital expenditure
+    * K-beauty products such as collagen face masks and lotions from a number of top Korean vendors
+    * lower-cost proteins, such as poultry and ground beef
+    * premium items such as USDA Prime beef and Wagyu
+    * For a limited time, the Food Court churro will be returning to all our U.S. locations starting this month.
+    * sardines
+    * high-fiber options such as edamame and granola snacks
+    * Kirkland Signature pretzel sandwiches
+    * Kirkland Signature walnuts from \$13.79 to \$9.99
+    * Kirkland Signature coarse black pepper from \$6.99 to \$5.99
+    * inflation in meat was offset by deflation in eggs and dairy
+    * minor shipping disruptions due to recent typhoons in Asia and Panama Canal delays due to El Niño
+    * discontinue our extended marketplace offering, Costco Next
+    * AI continues to grow in its influence on how our members are searching for products
+    * While starting from a low base relative to other channels, AI continues to grow in its influence on how our members are searching for products. Traffic to our site from AI search grew triple digits for the second consecutive quarter and continues to show the highest conversion rate of all site traffic. Similar to e-commerce sales overall, sales originated from AI search are led by appliances and consumer electronics. Interestingly, the Costco membership is also among the top items originated from AI searches, indicating that there is a strong positive sentiment around the value of our membership coming from these sources.
+    * resin prices
+    * agentic commerce
+    * deflationary items like eggs and dairy and butter and cheese
+    * premium items in USDA Prime and Wagyu beef
+    * you're the last to raise and first to lower
+
+  * https://ourworldindata.org/data-insights/electric-car-sales-are-growing-rapidly-in-turkey - Electric car sales are growing rapidly in Turkey | Our World in Data
+    * Turkey’s first domestic electric car manufacturer, Togg, has quickly become the market leader

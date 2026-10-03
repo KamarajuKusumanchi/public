@@ -1,0 +1,36 @@
+==== 2026-09-27 ====
+reading journal:
+  * https://ir.chipotle.com/2026-08-19-CHIPOTLE-LAUNCHES-THE-SALISH-MATTER-ORDER-INSPIRED-BY-ONE-OF-GEN-ALPHAS-BIGGEST-CELEBRITIES - CHIPOTLE LAUNCHES THE SALISH MATTER ORDER INSPIRED BY ONE OF GEN ALPHA'S BIGGEST CELEBRITIES - Aug 19, 2026
+    * The Salish Matter Order features a Kid's Cheese Quesadilla with white rice, black beans and hand-mashed guac, served with kid's chips and chocolate milk.
+
+  * https://investors.centene.com/2026-08-20-Superior-HealthPlan-has-supported-more-than-312,000-Texas-pregnancies-since-2022-through-the-Start-Smart-for-Your-Baby-R-program - Superior HealthPlan has supported more than 312,000 Texas pregnancies since 2022 through the Start Smart for Your Baby® program - Aug 20, 2026
+    * Superior HealthPlan, a company of Centene
+
+  * https://news.lockheedmartin.com/2026-08-20-Lockheed-Martin-and-Saildrone-Demonstrate-Launch-from-USV-Platform - Lockheed Martin Corporation | Lockheed Martin
+    * Surveyor class Saildrone
+    * Joint-Air-to-Ground (JAGM) Dual Launcher
+    * Adjunct Remote Engagement System (ARES)
+    * USS Theodore Roosevelt (CVN-71) Carrier Strike Group
+    * ARES—a remotely operated combat system
+    * electronic warfare (EW)
+    * Saildrone Surveyor
+    * MH-60S helicopter
+    * the U.S. Navy Fleet Experimentation Program (FLEX)
+    * Exercise Rim of the Pacific (RIMPAC) 2026, the world’s largest international naval exercise
+    * :USV = unmanned surface vehicle?
+    * :Seems like a real technical progress on unmanned/autonomous naval strike capability
+
+  * https://ir.supermicro.com/news/news-details/2026/Supermicro-Announces-Completion-of-Independent-Investigation-and-Continued-Enhancement-of-Export-Compliance-Program/default.aspx - Super Micro Computer, Inc. - Supermicro Announces Completion of Independent Investigation and Continued Enhancement of Export Compliance Program
+    * The investigation was conducted by Munger, Tolles & Olson LLP, which engaged AlixPartners, LLP, as an independent forensic accounting consultant
+
+  * https://apps.fas.usda.gov/psdonline/circulars/production.pdf -> pg-29
+    * :US is very efficient in producing corn. In 2024/25, the corn yield was 11.26 metric tons per hectare vs. 4.95 metric tons per hectare for the rest of the world. It also produces a lot of corn - 378.27 million metric tons in 2024/25 vs. 856.77 million metric tons from the rest of the world.
+
+  * https://www.bloomberg.com/news/articles/2026-09-11/pennsylvania-data-center-limits-are-a-threat-to-gas-firms-trade-group-says - Marcellus Shale Coalition Warns Data Center Limits Could Hurt Gas Producers - Bloomberg
+    * Pennsylvania Governor Josh Shapiro
+    * the Marcellus Basin, which spans most of Pennsylvania and West Virginia
+
+  * https://www.bloomberg.com/news/articles/2026-09-11/interdigital-seeks-118-million-from-disney-in-patent-fight - InterDigital Seeks \$118 Million from Disney in Patent Fight - Bloomberg
+    * InterDigital Inc., a technology and patent licensing company
+    * high-dynamic-range, or HDR
+    * HDR is designed to improve picture quality by displaying a wider range of brightness and color, allowing more detail in both dark and bright parts of an image.

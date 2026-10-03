@@ -1,0 +1,37 @@
+===== reformat clipboard contents without using shell =====
+==== summary ====
+today | 2026-09-18
+
+I built a static html page (https://github.com/KamarajuKusumanchi/rutils/blob/master/tools/clip2wiki.html) that uses javascript to reformat clipboard contents without having to go to shell.
+
+Basically, it converts
+<code>
+# [title](url)
+- foo
+- bar
+</code>
+
+in the clipboard to
+<code>
+  * url - title
+    * foo
+    * bar
+</code>
+
+without having to switch context.
+ 
+It is a very niche use case. But the cool thing here is that I was able to do this in just couple of hours without having to learn any javascript.
+ 
+I also did not have to worry about css styles, how to structure the html page into two blocks etc., Claude was able to figure out all those details.
+
+==== backgroud ====
+
+There is a chrome extension called "Super Simple Highlighter" to highlight text while reading web pages.
+
+The extension lets users to copy the highlights in markdown format.
+
+I store those highlights in my wiki which uses a different format called dokuwiki format.
+ 
+So my work flow is
+
+open a web page -> highlight text while reading it -> export them to clipboard (in markdown format) by clicking a button -> convert them to dokuwiki format using the new tool -> store the notes in one central place.

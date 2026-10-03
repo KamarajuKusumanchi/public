@@ -65,3 +65,10 @@ These days Gemini is often failing with the following error:
 <code>
 I'm having a hard time fulfilling your request. Can I help you with something else instead?
 </code>
+
+==== 2026-09-24 ====
+tags | AI use cases
+
+Gemini converted a handwritten document in Telugu script to Telugu text. I just took a picture of the document and asked Gemini to do it. It did a very good job.
+There were couple of mistakes which I was able to rectify using https://engtel.in/english-to-telugu-typing/ .
+

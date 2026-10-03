@@ -1,6 +1,23 @@
 ===== 2026 =====
 
 
+==== 2026-10-01 ====
+  * https://en.wikipedia.org/wiki/Marden%27s_theorem - Marden's theorem
+
+==== 2026-09-25 ====
+  * https://ourworldindata.org/data-insights/more-indians-live-in-the-gulf-states-than-in-the-us-uk-and-canada-combined - More Indians live in the Gulf states than in the US, UK, and Canada combined
+
+==== 2026-09-19 ====
+  * Here's a short story that says a lot about how banking really works. <WRAP>
+> To teach children about the banking system, a U.S. primary school walked its students to a local bank where each opened a savings account into which each deposited $5. Implicit in this activity is the message that the bank is trustworthy. Another bank then acquired that bank and charged all low balance accountholders a monthly maintenance fee that wiped out the children’s savings. The children may have learned a more important lesson about the financial sector than the school intended.
+</WRAP> <WRAP>
+Ref:- https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3855830 - Alternatives to Financial Education -> pg-9
+</WRAP>
+
+==== 2026-09-15 ====
+  * https://www.youtube.com/watch?v=sPUonzHWZEY - Interest rates and Stock Prices: An Old Market Debate Replayed
+    * The above video answers questions like "how will raising interest rates impact equity markets" among many other things.
+
 ==== 2026-08-19 ====
   * https://www.nobelprize.org/stories/women-who-changed-science/katalin-kariko/ - Katalin Karikó
     * This is the story of Katalin Karikó, who spent decades being demoted, defunded, and dismissed for her belief in mRNA. Her 2005 discovery became the backbone of the COVID vaccines and won her the 2023 Nobel Prize in Physiology or Medicine, shared with Drew Weissman.

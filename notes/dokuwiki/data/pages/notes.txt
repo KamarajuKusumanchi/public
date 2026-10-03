@@ -13,6 +13,7 @@
   * [[pdftk notes]]
   * [[tar usage]]
   * [[find usage]]
+  * [[rm usage]]
 
 ==== apps ====
   * [[zim notes]]
@@ -360,6 +361,10 @@
   * [[rss readers]]
   * [[rss2email notes]]
   * [[windows terminal notes]]
+  * [[remote desktop]]
+  * [[oil notes]]
+  * [[curl_cffi notes]]
+  * [[maven notes]]
 
 ==== by date ====
   * [[reading journal 2024]]

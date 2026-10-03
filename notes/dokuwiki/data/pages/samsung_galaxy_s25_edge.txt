@@ -3,6 +3,8 @@
   * [[transfer Whatsapp chats from Google Pixel 6 to Samsung Galaxy S25 Edge]]
 
 ==== next word prediction ====
+tags | android
+
 Issue: In Blackberry, there was a feature that analyzed all the words I typed and predicted the next word I would type. It was so accurate that after a while I was not explicitly typing any words and just clicking on the next prediction to complete my whole message. I want to replicate that in Samsung Galaxy S25 Edge.
 
 Solution:

@@ -1,0 +1,69 @@
+==== 2026-09-23 ====
+reading journal:
+  * https://www.bloomberg.com/news/features/2026-09-10/how-jason-carroll-built-hudson-river-trading-and-a-27-billion-fortune - How Jason Carroll Built Hudson River Trading and a \$27 Billion Fortune - Bloomberg
+    * Jason Carroll and Alex Morcos
+    * Tower Research
+    * heaped the cart
+    * sitting atop the firm they started
+    * Hudson River Trading, one of Wall Street’s most lucrative high-speed traders and market-makers
+    * Carroll has generated a personal fortune surpassing \$27 billion
+    * HRT’s more than 1,200 employees
+    * better-known rival Citadel Securities
+    * Harvard alumnus Ken Griffin
+    * Carroll
+      * 48
+      * eschews the spotlight, business suits
+      * rides the subway to HRT’s offices in lower Manhattan
+      * races sailboats
+      * 62.5% stake in HRT
+    * Kathryn Wylde, the former head of the Partnership for New York City
+    * HRT: Be quick, highly technical, low-drama and off the public’s radar
+      * second quarter, net trading revenue reached \$11.4 billion
+    * pack leader Jane Street
+    * HRT's estimated value exceeds \$45 billion
+      * six times last year’s earnings of more than \$8 billion
+    * Jeff Yass
+    * Carroll hewed closer to the path of his father
+    * Washington’s Sidwell Friends School
+    * internship at the National Institutes of Health
+    * map of glucocorticoid receptor target genes
+    * Howard Hughes Medical Institute
+    * internship at a Silicon Valley startup
+    * taught sailing to kids
+    * Tower co-founder Mark Gorton
+      * built Limewire, the peer-to-peer file-sharing service
+    * sausages from Myers of Keswick
+    * Prashant Lal
+      * partner at HRT
+    * Carroll, Morcos and Suhas Daftuar
+    * HRT initially focused on Nasdaq-listed stocks
+    * in 2005 the Securities and Exchange Commission adopted a sweeping set of market reforms known as Reg NMS, which standardized rules for transactions across US stock exchanges, accelerating the broader shift toward electronic trading
+    * 2008 financial crisis
+    * many hobbled banks shrank trading operations
+    * HRT enlisted Adam Nunes, a Nasdaq executive, as head of risk in 2009 to help it expand
+    * prime brokerage agreement
+    * new market to access
+    * Morcos and Daftuar left in 2012 to pursue an interest in Bitcoin
+    * research center Chaincode Labs
+    * expanded HRT’s partnership to include Lal and trader Oaz Nir
+    * Lal as the most visible: He hosts town halls, gets involved in compensation decisions and handles human resources
+    * Nir was soft-spoken, known for his technical skills and for being a near constant presence at the office. He left last year and is now semi-retired.
+    * visceral hatred
+    * HRT hosts annual “surges,” temporarily shuffling employees among teams to work on projects
+    * risk-taking hedge fund pod shop
+    * luxurious version of communism
+    * sailing for the Harvard Crimson
+    * professional sailor Chad Corning
+    * colleagues priding themselves on shaving fiber optic cable connections to the lowest-possible millimeter to speed market access
+    * Latency has been arbitraged for the most part
+    * Iain Dunning, HRT’s head of AI research
+    * Bloomberg’s Odd Lots podcast
+    * HRT commissions its own custom chips for specific strategies and is investing billions in artificial intelligence
+
+  * https://www.cnbc.com/2026/09/11/altimeters-gerstner-blasts-researchers-voicing-ai-extinction-warnings.html - Altimeter's Gerstner blasts researchers voicing AI extinction warnings
+    * Altimeter Capital CEO Brad Gerstner
+    * Gerstner’s firm is an investor in Anthropic, OpenAI, as well as enterprise search startup Glean and software and data analytics vendor Databricks
+
+  * https://www.cnbc.com/2026/09/18/netflix-is-in-the-doldrums-a-comeback-is-unlikely-wells-fargo-says.html - Netflix is in the doldrums. A comeback is unlikely, Wells Fargo says
+    * Shares of Netflix have fallen nearly 20% in 2026 and 28% over the past year
+    * Of the 52 analysts covering Netflix, 38 have a buy or strong buy rating on the stock

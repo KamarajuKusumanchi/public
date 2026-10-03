@@ -1,0 +1,76 @@
+==== 2026-09-16 ====
+reading journal:
+
+  * https://www.vanityfair.com/news/2008/05/monsanto200805 - Monsanto's Cruel, and Dangerous, Monopolization on American Farming
+    * Gestapo
+    * farmers
+    * planted in the spring, harvested in the fall, then reclaimed and cleaned the seeds over the winter for re-planting the next spring
+    * Monsanto developed G.M. seeds that would resist its own herbicide, Roundup, offering farmers a convenient way to spray fields with weed killer without affecting crops.
+    * For nearly all of its history the United States Patent and Trademark Office had refused to grant patents on seeds, viewing them as life-forms with too many variables to be patented.
+    * But in 1980 the U.S. Supreme Court, in a five-to-four decision,
+    * extended patent law to cover "a live human-made microorganism."
+    * a Pseudomonas bacterium developed by a General Electric scientist to clean up oil spills
+    * Monsanto's patented Roundup Ready seeds
+    * seeds are cleaned by commercial dealers for re-planting
+    * the ubiquitous weed killer Roundup
+    * the fictional company "U-North" in the movie Michael Clayton, an agribusiness giant accused in a multibillion-dollar lawsuit of selling an herbicide that causes cancer.
+    * sugar beets and alfalfa
+    * Seminis, which controlled 40 percent of the U.S. market for lettuce, tomatoes, and other vegetable and fruit seeds
+    * country's third-largest cottonseed company, Emergent Genetics
+    * Monsanto
+      * St. Louis based corporation
+    * Pilot Grove, Missouri, population 750, sits in rolling farmland 150 miles west of St. Louis
+    * trained its legal guns on
+    * The investigative work was outsourced to a St. Louis agency, McDowell & Associates
+    * makes no bones about the extent of this effort
+    * scorched earth tactic
+    * Monsanto was founded in 1901 by John Francis Queeny, a tough, cigar-smoking Irishman with a sixth-grade education.
+    * saccharin, an artificial sweetener then imported from Germany
+    * He called the company the Monsanto Chemical Works, Monsanto being his wife's maiden name.
+    * That steady customer was a new company in Georgia named Coca-Cola
+    * vanillin
+    * In 1917, Monsanto began making aspirin, and soon became the largest maker worldwide.
+    * Where the father had been a classic entrepreneur, Edgar Monsanto Queeny was an empire builder with a grand vision.
+    * artificial caffeine
+    * Its safety glass protects the U.S. Constitution and the Mona Lisa.
+    * Its synthetic fibers are the basis of Astroturf.
+    * molecular-biology group for research in plant genetics
+    * Monsanto scientists were the first to genetically modify a plant cell
+    * rebranded itself into a "life sciences" company
+    * spun off its chemical and fibers operations into a new company called Solutia
+    * For many years Monsanto produced two of the most toxic substances ever known - polychlorinated biphenyls, better known as PCBs, and dioxin
+    * a powerful herbicide known as 2,4,5-T, called "weed bug"
+    * The name dioxin refers to a group of highly toxic chemicals that have been linked to heart disease, liver disease, human reproductive disorders, and developmental problems.
+    * the International Agency for Research on Cancer, a branch of the World Health Organization
+    * chloracne, a condition similar to common acne but more severe, longer lasting, and potentially disfiguring
+    * the factory manufactured Agent Orange, the powerful herbicide which the U.S. military used to defoliate jungles during the Vietnam War
+    * PCBs as industrial coolants and insulating fluids for transformers and other electrical equipment
+    * One of the wonder chemicals of the 20th century, PCBs were exceptionally versatile and fire-resistant, and became central to many American industries as lubricants, hydraulic fluids, and sealants.
+    * But PCBs are toxic.
+    * A member of a family of chemicals that mimic hormones, PCBs have been linked to damage in the liver and in the neurological, immune, endocrine, and reproductive systems.
+    * classify PCBs as "probable carcinogens."
+    * contaminated soil dug up and carted off
+    * streambeds scooped of toxic residue
+    * Once PCB is absorbed into human tissue, there it forever remains.
+    * vile odors emanating from an old quarry outside the village
+    * a hydraulic fluid for submarines called Pydraul 150, which contained PCBs
+    * Joe Crockett, Secretary of the Alabama Water Improvement Commission
+    * Kleinpeter
+    * Louisiana's heat
+    * Baton Rouge
+    * "From Cows Not Treated with rBGH."
+    * artificial bovine growth hormone, a supplement developed by Monsanto that can be injected into dairy cows to increase their milk output
+    * rBGH, or rBST, a term by which it is also known
+    * the F.D.A. in 1993 approved commercial use of rBST, basing its decision in part on studies submitted by Monsanto
+    * Monsanto began selling the supplement in 1994 under the name Posilac. Monsanto acknowledges that the possible side effects of rBST for cows include lameness, disorders of the uterus, increased body temperature, digestive problems, and birthing difficulties.
+    * mastitis, an udder infection in which bacteria and pus may be pumped out with the milk
+    * Supermarket chains such as Kroger, Publix, and Safeway
+    * companies have turned away from rBGH products, including Starbucks, which has banned all milk products from cows treated with rBGH
+    * A Monsanto-backed group called AFACT - American Farmers for the Advancement and Conservation of Technology
+    * AFACT reportedly uses the same St. Louis public-relations firm, Osborn & Barr, employed by Monsanto
+    * Steven Milloy, the "junk science" commentator for FoxNews.com and operator of junkscience.com, who calls himself the "junkman," was a registered lobbyist for Monsanto
+
+  * https://www.bloomberg.com/news/articles/2026-09-09/google-gives-a-20-year-lifeline-to-nordic-nuclear-power-plant - Google Secures 20-Year Nuclear Power Supply for Finland Data Centers
+    * Nordic utility Fortum Oyj
+    * the Loviisa nuclear power plant
+    * Fortum’s Chief Executive Officer Markus Rauramo

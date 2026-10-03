@@ -153,6 +153,60 @@ Note that checking this box comes with many side effects.
 
 So choose your poison.
 
+==== starting applications ====
+
+^Program name        ^command^shortcut                          ^tested on            ^
+|Windows Task Manager|taskmgr|ctrl-shift-esc                    |Windows 10 Enterprise|
+|Windows Task Manager|taskmgr|ctrl-alt-del -> Start Task Manager|Windows 7 Enterprise |
+
+==== git bash ====
+
+Download it from https://github.com/git-for-windows/git/releases
+
+==== set up HOME directory ====
+
+system = windows 7 Enterprise
+
+<code>
+Control Panel -> System and Security -> System -> Advanced system settings
+-> Environment Variables
+</code>
+
+create a new one called HOME and assign it to whatever you like. I normally set this to C:\Users\<username>
+
+See also: https://en.wikipedia.org/wiki/Home_directory gives a list of default home directories per OS.
+
+==== single line tips ====
+
+  * start . - To start the windows explorer in the current directory
+  * start /path/to/dir - To start the windows explorer in the directory of interest.
+
+==== accessing file locally from browser ====
+
+sample path
+
+<code>
+file:///H:/path/to/file.html
+</code>
+
+==== send output to file ====
+
+<code>
+script.cmd 1> stdout.txt 2> stderr.txt
+</code>
+
+Ref:- https://stackoverflow.com/questions/503846/how-do-i-echo-and-send-console-output-to-a-file-in-a-bat-script
+
+==== favorite command prompt configuration ====
+
+  * properties -> Options -> Buffer Size = 999 <WRAP>
+Maximum allowed is 999
+</WRAP>
+
+  * properties -> Layout -> Height = 9999 <WRAP>
+Maximum allowed is 9999
+</WRAP>
+
 ==== search button in taskbar not working ====
 Symptom: The search button in the task bar does not respond to the keyboard.
 

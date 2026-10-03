@@ -1,0 +1,5 @@
+==== 2026-09-26 ====
+reading journal:
+  * https://ir.virtu.com/news-releases/news-release-details/virtu-financial-announces-new-notional-order-capabilities-10b-18 - Virtu Financial, LLC - Virtu Financial Announces New Notional Order Capabilities for 10b-18 Corporate Buyback Execution
+    * four algorithms: VWAP/TWAP, POV, FAN Aggressive and Passive, and Covert Aggressive
+    * Truist Bank, one of Virtu's key sell-side partners for 10b-18 notional order flow

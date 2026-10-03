@@ -1,0 +1,11 @@
+==== remove files with special names ====
+
+To remove a file named "-h" in the current working directory, you can do
+<code>
+rm -- -h
+</code>
+
+or
+<code>
+rm ./-h
+</code>

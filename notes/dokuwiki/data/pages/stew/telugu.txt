@@ -1,3 +1,7 @@
+==== websites ====
+  * https://engtel.in/english-to-telugu-typing/
+    * Here you can write Telugu in English script and it will convert it to Telugu script
+
 ==== dummy ====
   * న్యూటన్ గతి సూత్రాలు
   * ఐన్‌స్టీన్ సాపేక్ష సిధ్ధాంత సమీకారణలు

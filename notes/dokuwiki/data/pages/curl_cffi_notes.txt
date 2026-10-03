@@ -1,0 +1,26 @@
+==== latest version ====
+asof | 2026-09-26
+
+  * The latest version of curl_cffi is 0.16.3
+    * Ref:- https://pypi.org/project/curl-cffi/
+
+==== source code ====
+  * https://github.com/lexiforest/curl_cffi
+
+==== documentation ====
+  * latest
+    * https://curl-cffi.readthedocs.io/en/latest/
+  * stable
+    * https://curl-cffi.readthedocs.io/en/stable/
+  * tags | old versions, version specific
+    * https://curl-cffi.readthedocs.io/en/v0.15.0/
+
+==== list of available curl_cffi profiles ====
+  * https://curl-cffi.readthedocs.io/en/stable/impersonate/targets.html or https://curl-cffi.readthedocs.io/en/latest/impersonate/targets.html
+
+You can also go there by
+  * https://curl-cffi.readthedocs.io/en/latest/ -> Impersonate Guide -> click the link under "Supported browser impersonate targets"
+
+side notes:
+  * chrome146 was added in 0.15.0
+  * chrome150 was added in 0.16.1

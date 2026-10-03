@@ -8,6 +8,30 @@ Policy:
 Why:
   * Both Goodreads and Storygraph assume that books are read from beginning to end. But I tend to read them non linearly, couple of pages here and there. This is my naive way to keep track of the progress.
 
+==== The Math Book - Big Ideas Simply Explained ====
+  * Title       : The Math Book - Big Ideas Simply Explained
+  * Author(s)   : Karl Warsi, Janet Dangerfield, Heather Davis, John Farndon, Jonny Griffiths
+  * Publisher   : DK
+  * Year        : 2019
+  * Pages       : 589 (this edition)
+  * ISBN-13     : 9781465480248
+  * Subjects    : 
+  * Edition URL : https://openlibrary.org/books/OL27307872M/The_Math_Book_Big_Ideas_Simply_Explained
+  * Work URL    : 
+  * Amazon      : https://www.amazon.com/s?k=9781465480248
+  * The PDF I am using has 589 pages.
+  * I will be using the page numbers in the book (and not pdf) to track progress.
+
+<WRAP group><WRAP column>
+^ date ^ pages ^ overall progress ^ notes ^
+| 2026-09-30  6:00 pm | [16-16], [71-71], (91-92], [176-178], [217-219) | [16-16], [71-71], (91-92], [176-178], [217-219) | |
+</WRAP></WRAP>
+
+partially completed:
+  * (91 - Read from "The quest spreads" section onwards.
+  * 219) - Have to start reading from "Infinitesimals" section onwards.
+
+
 ==== The Little Book That Builds Wealth ====
   * Title       : The Little Book That Builds Wealth: Morningstar's Knock-out Formula for Finding Great Investments
   * Author(s)   : Pat Dorsey

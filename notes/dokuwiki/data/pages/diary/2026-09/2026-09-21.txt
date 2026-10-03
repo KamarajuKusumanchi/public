@@ -1,0 +1,37 @@
+==== 2026-09-21 ====
+reading journal:
+  * https://www.bloomberg.com/features/2026-india-ev-rickshaws/ - India’s EV Market Shaped by E-Rickshaws Built in Makeshift Workshops
+    * piloting them
+    * heavy contraptions laden with fares and freight
+    * registered e-rickshaws
+    * Jama Masjid, a historic mosque in Delhi
+    * auto-rickshaws are now often battery-powered
+    * e-rickshaws top out at about 25 kilometers per hour (15 mph), versus 50kph to 60kph for auto-rickshaws
+    * you can also order an e-rickshaw via Uber
+    * e-rickshaws are mostly built in sheds, garages and makeshift workshops rather than in big factories
+    * burlier
+    * they come with a throttle and require no pedaling
+    * Widespread unemployment is drawing younger workers into the informal workshops, where they can learn to assemble the e-rickshaws on the job
+    * big auto-rickshaw manufacturers such as Mahindra, Bajaj and Piaggio introducing e-rickshaws
+    * A basic model runs about 130,000 rupees (\$1,400) roughly five times the cost of a pedal rickshaw
+    * LokSuvidha Finance Ltd., had 2.8 billion rupees of e-rickshaw loans in its portfolio
+    * carry as much as 700 kilograms (1,453 pounds)
+    * e-rickshaws as a way to reduce air pollution and cut reliance on imported oil
+    * Delhi banned gasoline- and diesel-powered auto-rickshaws more than two decades ago, permitting only models that run on compressed natural gas
+    * Delhi will stop registering new gas-powered auto-rickshaws from January, allowing only electric models
+    * permits are now limited to owner-drivers, a move aimed at stopping the expansion of operations that purchase fleets and rent them out
+    * Most of these vehicles run on lead-acid batteries, the heavy, boxy ones that gasoline cars use
+    * They typically last only a year or two, so battery-rental services have sprung up.
+    * rents one every day for 100 rupees, leaving his old battery as collateral
+    * lithium-ion batteries (used in modern devices from cellphones to electric cars) are lighter, last longer and charge faster
+    * lead-acid cost far less than lithium-ion
+    * tradespeople sell wheels, rims, headlights, horns, speedometers and seats
+    * spiffy upholstery, ear-splitting sound systems and elaborate decorations
+    * ferrying food and packages for delivery apps
+
+  * https://www.bloomberg.com/news/articles/2026-09-10/bending-spoons-agrees-to-buy-workspace-miro-for-1-36-billion - Bending Spoons Agrees to Buy Miro for \$1.36 Billion - Bloomberg
+    * Bending Spoons SpA
+      * Italian technology group
+      * acquires software firms that are waning in popularity or past their prime, buying at a bargain price, and then cutting costs and raising prices.
+    * workplace-collaboration platform Miro
+    * Airtable makes tools that let non-technical employees build customized apps

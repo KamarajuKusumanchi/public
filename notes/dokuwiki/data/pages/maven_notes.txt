@@ -1,0 +1,2 @@
+==== links I came across ====
+  * https://maven.apache.org/guides/introduction/introduction-to-profiles.html - Introduction to Build Profiles – Maven

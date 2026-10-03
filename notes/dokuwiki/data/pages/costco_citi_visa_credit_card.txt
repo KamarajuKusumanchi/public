@@ -1,0 +1,6 @@
+===== annoyances =====
+==== unable to disable Flex Pay display prompts ====
+asof | 2026-09-17
+
+For transactions above a certain amount ($75 ?), there is a "Eligible for Citi Flex Pay" prompt displayed below the transaction. I find it annoying and distracting. I want to disable it so that I do
+not accidentally click on it. But there seems to be no way to opt out of it or disable it.

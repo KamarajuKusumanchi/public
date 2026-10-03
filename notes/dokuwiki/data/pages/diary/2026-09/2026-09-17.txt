@@ -1,0 +1,112 @@
+==== 2026-09-17 ====
+reading journal:
+  * https://www.cnbc.com/2026/09/09/defense-tech-covenant-anthem-missile.html - Defense tech firm Covenant opens U.S. missile factory, exits stealth
+    * Defense tech startup Covenant
+    * Peter Thiel’s Founders Fund
+    * Lux, 8VC, Aleph, Lightspeed and Altimeter Capital
+    * Anthem long-range missiles
+  * https://www.cnbc.com/2026/09/10/openai-chatgpt-for-financial-services-targets-work-of-junior-bankers.html - OpenAI ChatGPT for Financial Services targets work of junior bankers
+    * ChatGPT for Financial Services
+    * enterprise product, ChatGPT Work
+    * GPT-6 Astra
+    * native data access from LSEG, Daloopa, Crunchbase and PitchBook that furnishes the system with things like financial statements and earnings transcripts
+    * geared toward investment banking and equity research
+    * cognitive atrophy
+  * https://www.cnbc.com/2026/09/09/robinhood-ceo-says-companies-cant-control-how-their-stock-is-tokenized-as-amc-clash-escalates.html - Robinhood CEO says companies can't control how their stock is tokenized as AMC clash escalates
+    * Robinhood CEO Vlad Tenev
+    * AMC CEO Adam Aron
+
+  * https://www.wsj.com/health/healthcare/patients-are-flying-to-china-for-the-latest-cancer-treatment-528659c3 - Patients Are Flying to China for the Latest Cancer Treatment
+    * non-Hodgkin lymphoma, a blood cancer
+    * chemotherapy, radiotherapy and immunotherapy
+    * CAR-T treatment
+      * a treatment in which a patient’s immune cells are extracted, re-engineered in a laboratory and reintroduced into the body to fight cancer cells
+      * short for chimeric antigen receptor T-cell therapy
+      * can range between \$150,000 and \$230,000 in China, versus \$550,000 to \$850,000 in the U.S.
+    * SinoUnited Hospital in Shanghai
+      * Dr. Kathy Shi, the hospital’s founder and chief executive
+        * a cardiologist who did her postdoctoral work at Emory University in Atlanta
+    * Jiahui International Hospital in Shanghai
+      * Xuan Linli, chief of medical oncology
+    * Sairah Ahmed, director of the CAR-T program in the department of lymphoma and myeloma at the University of Texas MD Anderson Cancer Center in Houston
+    * CAR-T treatment for a cancer of the stomach and upper small intestine
+    * solid tumors
+    * drainage tube
+    * MD Anderson, Mayo Clinic in Minnesota, Johns Hopkins Hospital in Baltimore
+    * CAR-T therapy for blood cancers, including leukemia, lymphoma and myeloma
+    * stomach-cancer treatment
+    * CARsgen Therapeutics
+      * Shanghai-based
+      * Li Zonghai, founder and chief executive
+    * modalities
+    * Harnessing the immune system to attack cancer is the principle behind many of this century’s medical advances, and the pace is accelerating.
+    * Cambridge, Mass.-based Moderna
+    * pancreatic tumors
+    * CAR-T therapies have been studied in the U.S. since the 1980s and in China since the 1990s.
+    * CAR-T remains a niche within cancer treatment because it can treat a limited number of cancer types.
+    * For now, CAR-T treatment generally comes only after other treatments have failed, in part because of potential side effects such as inflammation caused by the infusion.
+    * CAR-T therapy can require intensive care and intervention from cardiologists, neurologists and other specialists
+    * medical visas
+
+  * https://www.wsj.com/opinion/an-award-for-scholars-who-tell-the-truth-3c5d37e8 - An Award for Scholars Who Tell the Truth
+    * The Carob Trust Prize for Academic Courage will honor social scientists who face unjustified attacks
+    * the Journal of Political Economy
+    * the Foundation for Individual Rights and Expression
+    * McCarthyism
+    * robustness checks
+    * motives impugned
+    * MacArthur Fellowship
+    * an X Prize
+    * for scholars who were right when it was costly to be right
+    * Carob Trust Prize for Academic Courage
+    * The prize awards \$1 million each to as many as five social scientists a year who have demonstrated intellectual independence, published findings that were attacked rather than answered, and been validated by the evidence—despite the professional cost.
+    * The selection criteria are designed to distinguish courage from contrarianism
+    * institutional leadership
+    * Harvard economist and Nobel laureate Eric Maskin
+    * Johns Hopkins sociologist Stefanie DeLuca
+    * Brown University economist Glenn Loury
+    * epistemology
+    * Mr. Ackman, who funds it
+    * Mr. Fryer, a Journal contributor, is a professor of economics at Harvard
+    * Mr. Ackman is CEO of Pershing Square Capital Management
+
+  * https://www.wsj.com/finance/currencies/robinhood-strikes-deal-with-crypto-com-in-latest-prediction-markets-push-901a32aa - Robinhood Strikes Deal With Crypto.com in Latest Prediction-Markets Push
+    * event contracts backed by Crypto.com’s OG.com business
+
+  * https://www.wsj.com/cio-journal/google-cloud-accenture-launch-unit-to-put-ai-engineers-on-site-with-customers-698a8628 - Google Cloud, Accenture Launch Unit to Put AI Engineers On-Site With Customers
+    * forward-deployed engineers, or FDEs
+    * Accenture Gemini Enterprise Business Group
+      * a new unit aimed at helping customers deploy Google Cloud’s agentic AI platform
+    * build AI applications on the Gemini Enterprise platform
+    * Google Cloud Chief Executive Thomas Kurian
+    * News Corp, owner of The Wall Street Journal, has a commercial agreement to supply content on Google platforms.
+    * Accenture CEO Julie Sweet
+    * automating invoice processing
+    * FDEs typically pass the project on to other Accenture counterparts to handle the actual scaling.
+    * Earlier this year, OpenAI launched OpenAI Deployment Co., a stand-alone services firm
+    * Anthropic also has an FDE offering it calls its Applied AI team
+
+  * https://www.wsj.com/business/corporate-america-is-axing-the-micro-team-boss-173d3e4e - Corporate America Is Axing the ‘Micro-Team’ Boss
+    * fiefdoms
+    * maangers of micro-teams - those with only one or two direct reports
+    * Intel Chief Financial Officer David Zinsner
+    * Managers should be like player-coaches, getting their hands dirty alongside their teams
+    * staffing firm Robert Half
+    * a promotion that doesn’t require them to become a manager
+    * small teams that used to be Axon’s norm
+    * CEO Dara Khosrowshahi
+    * George Arison, CEO of the dating app Grindr
+
+  * https://www.wsj.com/tech/ai/openai-millennium-prize-navier-stokes-math-2bf240f8 - OpenAI Says It Has Solved a Millennium Prize Problem—a Holy Grail of Math
+    * The lab said on Tuesday that one of its internal models has solved the Navier-Stokes existence and smoothness problem, a fundamental question about the rules that describe how liquids and gases move.
+    * Timothy Gowers, a Fields Medal-winning mathematician
+    * Jakub Pachocki, OpenAI’s chief scientist
+    * advances in combinatorial geometry and algebraic number theory
+    * GPT-6 Astra
+    * the infamous Riemann hypothesis, the P vs. NP problem and the Navier-Stokes equation
+    * OpenAI researcher Noam Brown
+    * OpenAI’s chief research officer Mark Chen
+    * Anthropic researcher Levent Alpöge and New York University math professor Tristan Buckmaster
+    * Claude-Louis Navier and George Gabriel Stokes
+    * the Clay Mathematics Institute
+    * In 2010, a reclusive Russian mathematician Grigori Perelman was honored for proving the Poincaré conjecture, the first Millennium Prize Problem to be solved. Then he proved just how unpredictable humans can be when he declined the money.

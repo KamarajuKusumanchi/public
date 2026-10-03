@@ -1,0 +1,45 @@
+==== 2026-09-24 ====
+rading journal:
+  * https://www.cnbc.com/2026/09/24/starbucks-to-close-250-stores.html - Starbucks to close 250 stores
+
+    * Brian Niccol
+      * Starbucks CEO
+    * second round of closures in North America during Niccol’s two-year tenure
+    * shutter about 250 cafes out of 18,000 locations in North America
+      * \$300 million in restructuring charges
+        * \$200 million to exit leases early and pay employees separation benefits
+        * \$100 million noncash charges from the disposal and impairment of restaurant assets.
+    * Mike Grams, Starbucks chief operating officer
+    * For fiscal 2026, Starbucks is now projecting net new openings of 440 cafes, down from its prior outlook of 600 to 650 locations. Those new cafes will come from its international markets.
+
+  * https://www.cnbc.com/2026/09/24/darden-restaurants-dri-q1-2027-earnings.html - Darden Restaurants (DRI) Q1 2027 earnings
+    * Darden Restaurants
+      * fine-dining business segment includes chains like The Capital Grille and Ruth’s Chris
+      * LongHorn Steakhouse
+      * Olive Garden
+
+  * https://www.bloomberg.com/features/2026-iran-internet/ - How Iran Built Its System of Internet Censorship
+    * internet freedom organization NetFreedom Pioneers
+    * 2003 Bam earthquake
+    * the “Peyvandha Page” — a list of links to alternative websites approved by the censors
+    * the reformist presidency of Mohammad Khatami in the late 1990s
+    * Witness, a free speech NGO
+    * the hardline President Mahmoud Ahmadinejad
+    * That sense of the walls closing in deepened in 2009
+    * the “Green Revolution”
+    * the Stuxnet virus that damaged Iran’s nuclear program in 2010
+    * single-use foreign phone numbers
+    * The Vienna Institute for International Economic Studies
+    * NetFreedom Pioneers
+    * Technology such as deep packet inspection
+    * Bloody Aban — named after the month in the Persian calendar
+    * the National Information Network, or NIN — a sovereign intranet, running on infrastructure entirely based inside Iran
+    * Bale, Soroush, Rubika, iGap and others are designed to replace WhatsApp or Telegram, offering messaging, as well as some social commerce and payment features
+    * Aparat, launched in 2011, is similar in function to YouTube, and has millions of users in Iran and among the diaspora
+    * middleboxes — devices that filter internet traffic
+    * country of more than 90 million people
+    * inflation to over 80% as of August
+    * Armenia, one of the few countries that allow Iranians to enter without a visa
+    * Starlink is banned in Iran, and penalties for owning or importing terminals for the service are harsh
+    * drones to search rooftops for terminals
+    * a million Iranians travel every year to Shi’a holy sites

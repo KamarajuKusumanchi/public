@@ -1,0 +1,32 @@
+==== 2026-09-20 ====
+reading journal:
+  * https://www.wsj.com/finance/banking/block-applies-to-establish-builders-bank-trust-3c6c9556 - Block Applies to Establish Builders Bank & Trust
+    * to establish a federally regulated, uninsured national trust bank called Builders Bank & Trust
+    * the Office of the Comptroller of the Currency, a federal banking regulator
+    * PayPal in December applied to form a bank that would offer business loans and savings and accounts. PayPal’s proposal was to form an industrial loan company (ILC), an entity that can lend money, hold insured deposits, and be owned by a non-financial institution.
+    * Buy-now-pay-later company Sezzle
+    * national bank charter
+
+  * https://www.wsj.com/tech/biotech/insilicos-co-ceo-has-big-hopes-that-fibrosis-drug-can-reverse-aging-too-1c5bf5a6 - Insilico’s Co-CEO Has Big Hopes That Fibrosis Drug Can Reverse Aging Too
+    * Alex Zhavoronkov, founder and co-chief executive of techbio company Insilico
+    * rentosertib
+    * idiopathic pulmonary fibrosis (IPF), an age-related lung disease
+    * proteomic aging clocks—machine-learning algorithms that analyze hundreds to thousands of proteins to establish a person’s biological age
+    * Peking University
+    * Westlake University
+    * the traditional route of trying to repurpose generics for anti-aging
+    * longitudinal study spanning 10 years
+    * AI can give drugmakers some “superpowers,”
+    * clinical significance
+    * heart fibrosis
+
+  * https://www.wsj.com/business/autos/carmakers-have-a-new-idea-to-boost-ev-range-add-a-gas-engine-16bbcc34 - Carmakers Have a New Idea to Boost EV Range: Add a Gas Engine
+    * The Subaru Crosstrek plug-in—discontinued after 2023
+
+  * https://www.wsj.com/tech/ai/ai-coding-startup-factory-more-than-triples-valuation-to-5-billion-871da697 - AI Coding Startup Factory More Than Triples Valuation to \$5 Billion
+    * Factory, which makes autonomous AI agents that code, has raised \$200 million at a \$5 billion valuation
+    * more than three times its valuation from five months ago
+    * Salesforce Chief Executive Marc Benioff
+    * hedge-fund manager Brad Gerstner
+    * Cursor is built as a model-agnostic product, allowing users to toggle between models from many different AI labs
+    * We have people who are obsessed with random things like etymology or the history of jazz music
