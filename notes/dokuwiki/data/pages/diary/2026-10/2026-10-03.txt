@@ -1,0 +1,60 @@
+==== 2026-10-03 ====
+reading journal:
+  * https://www.cnbc.com/2026/09/15/aws-cant-restore-service-to-bahrain-uae-6-months-after-iran-strikes.html - AWS can't restore service to Bahrain, UAE 6 months after Iran strikes
+    * In May 2025, OpenAI, Nvidia, Oracle and Cisco signed up to be core partners on UAE Stargate, a massive campus that was expected to have 5-gigawatt capacity and cover 10 square miles.
+    * building some sites underground, using blast-resistant concrete and drone and missile interceptors
+
+  * https://www.cnbc.com/2026/09/14/samsung-euclyd-ai-chip-funding.html - Samsung backs AI chipmaker Euclyd in \$230 million round
+    * Euclyd
+      * Dutch startup
+      * is building a chip for AI inference that seeks to rival Nvidia
+      * raised \$230 million funding round co-led by Samsung, Somerset Capital Partners, the Scaleup Europe Fund and Innovation Industries.
+      * CEO Bernardo Kastrup
+      * founded in 2024
+    * the Scaleup Europe Fund managed by EQT
+    * training and using AI models, known as inference
+    * OpenAI AI chip, the Jalapeño
+
+  * https://www.cnbc.com/2026/09/15/weapons-in-space-us-air-force-meink.html - U.S. confirms for first time it has weapons deployed in space
+    * U.S. Air Force Secretary Troy Meink
+    * The capability of the weaponry could range from reversible interference, such as jamming, to kinetic, permanently destructive effects
+
+  * https://www.cnbc.com/2026/09/18/nscale-ai-cloud-provider-ipo-nscl.html - AI cloud provider Nscale files to go public
+    * Nscale
+      * a cloud provider specializing in infrastructure for AI models
+      * ticker: NSCL
+      * \$1.02 billion net loss on \$140.6 million in revenue in the six months ended June 30, 2026
+      * The net loss over the same time period a year earlier was \$368.9 million, while revenue was \$10.4 million
+      * \$56.4 billion in remaining performance obligations
+      * rents out Nvidia graphics processing units (GPUs)
+      * plans to acquire statup Anyscale, whose software helps with the construction of AI models
+      * London-based
+      * over 1,000 full-time employees as of Aug. 31.
+      * Competitors: Amazon, CoreWeave, Nebius
+    * neoclouds
+
+  * https://www.cnbc.com/2026/09/08/brian-kelly-bracket22-ai-agents.html - Hedge funder Brian Kelly built Bracket22 to be powered entirely by AI
+    * Brian Kelly
+      * Hedge-fund manager
+      * previously ran a cryptocurrency hedge fund
+      * founded Bracket22, a trading firm powered entirely by agentic AI
+    * Bracket22 invests only Kelly’s own capital and trades cryptocurrencies, stocks and commodities
+    * His AI agent names: Steffi, Desmond
+
+  * https://www.cnbc.com/2026/09/22/kalshi-asks-cftc-to-allow-margin-trading-on-its-platform-letting-users-buy-with-borrowed-funds.html - Kalshi asks CFTC to allow margin trading on its platform, letting users buy with borrowed funds
+
+  * https://www.cnbc.com/2026/09/28/amd-fei-fei-li-world-labs.html - AMD acquiring Fei-Fei Li's World Labs AI firm in deal worth \$8.2B
+    * AMD to acquire World Labs
+      * World Labs
+        * San Francisco-based AI lab developing a so-called world model, which can be used to simulate 3D environments
+        * founded by industry pioneer Fei-Fei Li
+      * \$8.2 billion all-stock transaction
+      * AMD
+        * previously invested in World Labs
+        * paid \$50 billion for Xilinx in 2022
+      * Fei-Fei Li
+        * was a Stanford professor
+        * previously worked for Google and led AI research
+        * She will become AMD’s chief scientist and an executive vice president at AMD
+    * World Labs model called Marble creating a 3D scene out of a few images
+

@@ -1,0 +1,22 @@
+==== 2026-10-15 ====
+reading journal:
+  * https://www.wsj.com/opinion/america-needs-more-capital-43428ee0 - America Needs More Capital - Larry Fink - 2026-10-14
+    * 50 years in finance
+    * After the financial crisis, banks had less capacity to lend. The capital markets filled much of the gap.
+    * Private credit grew. Companies, entrepreneurs and small businesses found new sources of financing.
+    * Computing infrastructure may be next.
+    * data centers are only one part of this build-out
+    * we have to finance and build the power and other infrastructure it requires
+    * Abundant and affordable power will be a competitive advantage on par with technology itself
+    * train electricians, welders and technicians
+    * For much of the past half-century, capital has grown faster than wages, rewarding people who owned financial assets more than those who relied on their paychecks
+
+  * https://www.wsj.com/opinion/how-to-grow-out-of-americas-debt-woes-economy-ai-tech-7322ce43?mod=article_inline - How to Grow Out of America’s Debt Woes - Larry Fink - 2024-11-05
+    * the U.S. has something no other nation does—the world’s deepest capital markets
+    * Between 1860 and 1890, railroad expansion accounted for 25% of the increase in GDP. The same proved true for highways a century later.
+    * Semiconductor-lithography machines require a level of precision comparable to firing a laser at the sky and hitting a golf-ball-size object on the moon, according to Chris Miller’s “Chip War: The Fight for the World’s Most Critical Technology.” It’s as expensive as it sounds.
+    * Data centers can be great investments for pension funds and 401(k)s, providing long-duration, high-coupon returns.
+    * The technicians who maintain data centers can earn more than \$100,000 a year without a college degree.
+    * Extra-high-voltage power lines take 13 years to permit in the U.S., versus 3.5 years in China.
+
+  * https://www.wsj.com/finance/stocks/berkshire-hathaway-builds-4-stake-in-bending-spoons-a9f97f44 - Berkshire Hathaway Builds 4% Stake in Bending Spoons

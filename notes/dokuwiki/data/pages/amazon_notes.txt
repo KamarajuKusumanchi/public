@@ -1,3 +1,4 @@
+===== dummy =====
 ==== stop marketing emails, messages, mails from Amazon====
   * Login -> "Account & Lists" button on top right -> Communication and content -> Communication preferences -> General settings
     * Email -> "Do not send me any marketing emails for now" -> uncheck
@@ -22,3 +23,24 @@ Hack: Buy an Amazon gift card of the same value with each "visa gift card". I di
 The cvv number is located in the signature box towards right. It is a bit confusing because usually it is besides the signature box. But in the case of Amazon prime chase visa credit card, it is in the signature box itself.
 
 Ref:- https://discussions.apple.com/thread/8501647
+
+
+==== price increases while trying to order ====
+today | 2026-10-07
+
+Issue:
+
+I was trying to order https://www.amazon.com/dp/glance/B0GC6NKRTP .
+If I do not login into my account, the price shows as \$18.39.
+But when I login and try to order the item, the price shows as \$19.50.
+FWIW I have Amazon Prime membership.
+
+Why it happens:
+
+There seems to be multiple sellers selling the item.
+
+Login to Amazon.com account -> go to the product page -> click "Other sellers on Amazon"
+
+There I see two sellers selling this item. One seller is selling it for \$18.39 but will deliver it on Sun 2026-10-11. The second seller is selling it for \$19.50 but will deliver it on Sat 2026-10-10.
+
+When I am logged out, it is picking one seller. But when I log in, it is picking a different seller.

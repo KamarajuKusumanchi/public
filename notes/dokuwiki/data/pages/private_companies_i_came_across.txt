@@ -13,3 +13,7 @@
     * backed by Andreessen Horowitz, Sequoia, JPMorgan and Citi
   * Clear Street
     * cloud native prime brokerage firm
+
+==== Daksh Trading ====
+  * https://www.dakshtrading.com/about-us - Daksh Trading
+    * HFT, algorithmic trading strategies, based in Hong Kong

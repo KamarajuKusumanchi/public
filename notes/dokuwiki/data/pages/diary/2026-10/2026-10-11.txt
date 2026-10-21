@@ -1,0 +1,43 @@
+==== 2026-10-11 ====
+reading journal:
+  * https://www.wsj.com/opinion/how-the-ai-boom-ends-0d9d47e7?mod=hp_opin_pos_5 - How the AI Boom Ends - WSJ
+    * venture capitalist Steve Jurvetson
+    * Chinese open-weight models like Z.ai’s GLM and Alibaba’s Qwen
+    * American AI labs have gone from 70% market share last year to 30% today
+    * Intelligence moves out to the edge of the network
+    * the popular open-source Qwen3.8 27B AI model
+    * Qualcomm recently announced a new Snapdragon neural processing unit, or NPU, for smartphones
+    * “mixture-of-experts” model
+    * NPUs, like Qualcomm’s new Snapdragon and Google’s Tensor chips
+    * delirium
+    * A Nvidia-backed startup, Reflection AI
+    * Agents are all the rage, from Meta’s Muse to xAI’s Grokbot
+      * They run on virtual machines in data centers but raise all sorts of privacy concerns
+    * Startup Perplexity recently teamed up with Nvidia to run agents on PCs. Zero token costs. And you own your data
+    * Jevons Paradox
+    * if prices drop 90%, demand must increase 900% just to stay flat
+    * internet demand grew while debt-laden Global Crossing spectacularly failed because prices dropped too fast
+    * Historically, semiconductors got 30% cheaper every year
+    * the “Great Migration.”
+    * Change doesn’t happen overnight. It happens gradually, then suddenly.
+  * https://archive.li/OY2p9 - The Sleepy Insurance Product That Came to Power Private Credit’s Ascent
+    * https://www.wsj.com/finance/the-sleepy-insurance-product-that-came-to-power-private-credits-ascent-e9586fa3
+    * The 3.7% annualized rate she earned over the 12-year life of her annuity handily beat the 1.9% she would have gotten from Treasurys. But it paled next to the annualized return of 13% on the S&P 500, the index to which her annuity was linked.
+
+  * https://www.wsj.com/finance/currencies/senate-investigation-finds-rampant-use-of-tethers-stablecoin-by-iranian-regime-ce652e22 - Senate Investigation Finds Rampant Use of Tether’s Stablecoin by Iranian Regime - 2026-09-28
+    * the Permanent Subcommittee on Investigations
+    * stablecoin of Tether, USDT, represents about 60% of all stablecoins by market capitalization
+    * Treasury Department
+    * has undertaken several attempts to isolate Iran, including one in August dubbed Operation Economic Outcast
+    * \$1.5 billion hack of the crypto exchange Bybit by North Korea
+    * Tether has the ability to freeze and “re-mint” USDT—meaning remove it from one wallet and re-create it in another
+    * TRM Labs
+
+  * https://www.wsj.com/finance/stocks/how-to-know-when-the-ai-boom-is-about-to-go-bust-61af3d26 - How to Know When the AI Boom Is About to Go Bust - 2026-09-27
+    * funding gap
+    * burn rate measured how much cash a money-losing startup was blowing through each quarter and how many months it had left before it ran out
+    * Holtec Nuclear
+      * aims to supply small modular reactors to AI hyperscalers
+      * is already profitable, and has other established nuclear businesses.
+      * paused its IPO plans this month (Sep 2026)
+ 

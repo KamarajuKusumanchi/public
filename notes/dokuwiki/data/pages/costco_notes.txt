@@ -27,13 +27,20 @@ Ref:- https://customerservice.costco.com/app/answers/answer_view/a_id/701/~/what
   * Gary Millerchip - Executive Vice President, CFO
   * Ron Vachris - President and CEO
 
-==== cash back rewards ====
+==== credit card rewards ====
+tags | cash back rewards
   * [asof | 2024-02-01] If you earn \$300 or more in cash back rewards, you can deposit the reward certificate directly into your bank. [1]
 
   * [asof | 2024-03-14] You can encash the entire Costco Citi credit card reward certificate at Costco without purchasing anything. Only the rewards from Costco membership requires a purchase. But the credit card rewards does not require a purchase.
 
 Ref:-
   * [1] https://www.reddit.com/r/Costco/comments/1agikui/there_is_a_new_way_to_redeem_your_costco_citi/
+\\
+
+  * [asof | 2026-10-13] If you are enrolled in paperless statements, the annual credit card reward certificate will be issued via email on or shortly after your February statement closing date. [2] You will not get the reward certificate in mail.
+
+Ref:-
+  * [2] https://www.citi.com/CRD/PDF/faqs.pdf
 
 ==== links I came across ====
   * https://tires.costco.com/

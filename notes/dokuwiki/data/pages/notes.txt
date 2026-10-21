@@ -365,6 +365,7 @@
   * [[oil notes]]
   * [[curl_cffi notes]]
   * [[maven notes]]
+  * [[notebook journal]]
 
 ==== by date ====
   * [[reading journal 2024]]

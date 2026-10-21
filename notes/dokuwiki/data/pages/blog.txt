@@ -68,7 +68,7 @@ Note:- My old blog is in http://raju.shoutwiki.com/wiki/Blog . I plan to migrate
   * 2020-05-12 [[Duplicate the last argument of the current command]]
 
   * 2020-04-14 [[Share facebook video whatsapp | Share a facebook video on whatsapp]]
-
+  * 2020-04-08 [[Coordinates of an element in a csv file]]
 ==== 2019 ====
   * 2019-01-10 [[Split file on column values]]
 ==== 2018 ====

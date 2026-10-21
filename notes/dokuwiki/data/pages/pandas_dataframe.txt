@@ -1562,6 +1562,9 @@ df = df.merge(right)
 
 Ref:- https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.merge.html
 
+==== Coordinates of an element in a csv file ====
+  * [[Coordinates of an element in a csv file]]
+
 ===== Missing values =====
 
 ==== number of missing values in a dataframe ====
@@ -1683,6 +1686,38 @@ Out[4]:
 
 Ref:- https://stackoverflow.com/questions/64438066/how-can-i-fillna-based-on-the-columns-from-another-dataframe/ - original question. Here, I changed the column names for brevity.
 
+==== remove blank lines ====
+<code>
+df = df.dropna(axis=0, how='all')
+</code>
+
+Consider
+<code>
+$ cat data.csv
+col1,col2,col3
+a,1,1.1
+b,2,2.2
+,,
+</code>
+
+<code>
+$ ipython
+In [1]: import pandas as pd
+   ...: df = pd.read_csv('data.csv')
+   ...: print(df)
+  col1  col2  col3
+0    a   1.0   1.1
+1    b   2.0   2.2
+2  NaN   NaN   NaN
+
+In [2]: df = df.dropna(axis=0, how='all')
+   ...: print(df)
+  col1  col2  col3
+0    a   1.0   1.1
+1    b   2.0   2.2
+</code>
+
+tested using | Python 3.14.5
 
 ===== Sample usage =====
 ==== read_csv usage ====

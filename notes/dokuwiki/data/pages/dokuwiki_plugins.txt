@@ -174,3 +174,26 @@ adminplugins
 ~~INFO:adminplugins~~
 
 Ref:- https://www.dokuwiki.org/plugin:info
+
+==== botcheck plugin ====
+  * https://www.dokuwiki.org/plugin:botcheck
+  * https://github.com/splitbrain/dokuwiki-plugin-botcheck
+
+==== manually install a plugin that is hosted on github ====
+Use case:
+
+I am not able to install the botcheck plugin (https://www.dokuwiki.org/plugin:botcheck) from the extension manager. When I go to the extension manager and search for it, there is no install button for it. When I go to https://www.dokuwiki.org/plugin:botcheck , it says
+
+> The missing download url means that this extension cannot be installed via the Extension Manager. Please see Publishing a Plugin on dokuwiki.org. Recommended are public repository hosts like GitHub, GitLab or Bitbucket.
+
+The plugin is available at https://github.com/splitbrain/dokuwiki-plugin-botcheck
+
+Solution:
+Login as admin -> Extension Manager -> Manual Install -> Install from URL: -> https://github.com/splitbrain/dokuwiki-plugin-botcheck/archive/refs/heads/master.zip
+
+In general, any gitub repo can be downloaded in zip format by using
+
+<code>https://github.com/<user>/<repo>/archive/refs/heads/<branch>.zip</code>
+
+See also:
+  * https://forum.dokuwiki.org/d/26239-botcheck-plugin-now-available-for-everyone - BotCheck Plugin now available for everyone

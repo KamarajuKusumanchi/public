@@ -1,3 +1,6 @@
+==== archive websites ====
+  * https://archive.is/
+
 ==== dummy ====
   * https://tally.so/ - Tally
     * Camp Speers retreat used this to create disclaimer forms.

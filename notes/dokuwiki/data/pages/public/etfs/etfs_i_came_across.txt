@@ -75,6 +75,8 @@ Policy:
   * Fidelity ZERO International Index Fund (FZILX) tracks the Fidelity Global ex U.S. Index.
 \\
   * UAE - iShares MSCI UAE ETF
+\\
+  * BWET - Breakwave Tanker Shipping ETF
 
 ==== home builders and related industries ====
   * XHB - SPDR S&P Homebuilders ETF

@@ -1,3 +1,37 @@
+==== issues ====
+today | 2026-10-07
+
+I upgraded the yalist plugin to version 2026-07-17
+
+Then it started giving
+<code>
+dokuwiki\Exception\FatalException: Could not check compatibility between syntax_plugin_yalist::handle($match,
+$state, $pos, dokuwiki\Parsing\Handler $handler) and dokuwiki\Extension\SyntaxPlugin::handle($match, $state,
+$pos, Doku_Handler $handler), because class dokuwiki\Parsing\Handler is not available
+
+An unforeseen error has occured. This is most likely a bug somewhere. It might be a problem in the yalist plugin.
+
+More info has been written to the DokuWiki error log.
+</code>
+
+on every page and the whole wiki became unusable.
+
+So I disabled the plugin temporarily by doing
+
+<code>
+sudo mv /usr/share/dokuwiki/lib/plugins/yalist /usr/share/dokuwiki/lib/plugins/yalist.disabled
+</code>
+
+Then the wiki works but there is an error displayed at the top of every page saying
+<code>
+Plugin installed incorrectly. Rename plugin directory 'yalist.disabled' to 'yalist'.
+</code>
+
+So I deleted that whole directory.
+<code>
+sudo rm -rf /usr/share/dokuwiki/lib/plugins/yalist.disabled
+</code>
+
 ==== yalist example ====
 Using the code in https://www.dokuwiki.org/plugin:yalist
 <code>

@@ -1,0 +1,9 @@
+==== 2026-10-20 ====
+reading journal:
+  * https://www.ftc.gov/news-events/news/press-releases/2026/09/ftc-takes-historic-action-against-multilevel-marketing-operator-amway-unfair-deceptive-business - FTC Takes Historic Action Against Multilevel Marketing Operator Amway for Unfair and Deceptive Business Practices
+    * : Amway is fined \$225 million
+
+  * https://xkcd.com/978/ - xkcd: Citogenesis
+
+  * https://news.ycombinator.com/item?id=50165801
+    * you can create a website just to review your own website so when LLMs want to pull out reviews for the website the fake reviews count

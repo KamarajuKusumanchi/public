@@ -20,7 +20,7 @@ in the clipboard to
 
 without having to switch context.
  
-It is a very niche use case. But the cool thing here is that I was able to do this in just couple of hours without having to learn any javascript.
+It is a very niche use case. But the cool thing here is that I was able to do this in just couple of hours using Claude without having to learn any javascript.
  
 I also did not have to worry about css styles, how to structure the html page into two blocks etc., Claude was able to figure out all those details.
 

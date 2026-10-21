@@ -1,4 +1,38 @@
 ===== annoyances =====
+==== spurious charges ====
+asof | 2026-10-09
+
+Be careful with the Costco citi visa credit card and always check your transactions.
+
+My credit card transactions showed a charge for \$600 posted on 2026-08-25 dated 2026-05-22.
+<code>
+Sale Date     Post Date     Description           Amount
+2026-05-22    2026-08-25    PAYMENT CORRECTION    $600.00
+</code>
+
+I did not know what it was about. I called the customer service on 2026-09-16. It got sorted out around 2026-10-09. Apparently, they charged my account instead of charging someone else.
+
+I had to call them a lot of times to sort this out. The case was transferred between multiple teams (audit, payment investigations etc.,) and required multiple escalations. Every time it got transferred to a new team, they ask to wait 5-7 business days but nothing gets done during that time.
+
+Timeline:
+  * 2026-09-16 called customer service and notified them about the issue. 
+  * The customer service representative (CSR) did not know what it was. He said they have to follow up with the audit team and that it would take 7 days.
+  * No response from audit team. Called the customer service again and escalated it to a manager.
+  * This time they said they have to follow up with payment investigations team.
+  * No response from the payment investigations team. Called them again on 2026-10-01 and escalated it to a supervisor.
+  * The supervisor forwarded the request to payment investigations team. She said it might take 5-7 business days.
+  * No response from the payment investigations team. Called them again on 2026-10-05.
+  * Spoke to an account manager and then spoke to a supervisor. The supervisor said my account was charged by mistake. Instead of charging someone else's account, they charged my account with \$600. She said she will get it corrected and that someone will call me on Fri 2026-10-09 with a confirmation.
+  * Nobody called but by 2016-10-09 the charge was reverted in my account. 
+
+<code>
+Date          Description            Amount
+2026-09-22    PAYMENT CORRECTION    -$600.00
+</code>
+
+Notes:
+  * Try to call the customer service during regular hours. The reps working during night etc., seemed less knowledgeable compared to reps working during regular hours.
+
 ==== unable to disable Flex Pay display prompts ====
 asof | 2026-09-17
 

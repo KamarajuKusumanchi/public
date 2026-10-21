@@ -1,0 +1,7 @@
+==== 2026-10-05 ====
+  * https://deadparrotbbs.com/why-plain-text-is-still-one-of-the-best-technologies-we-have/ - Why Plain Text Is Still One of the Best Technologies We Have | Dead Parrot BBS
+    * Rich documents exist because presentation and structure sometimes matter.
+    * Applications also provide useful abstractions. A database can enforce relationships that a directory full of text files cannot.
+    * A word processor can handle page layout that would be tedious to reproduce manually.
+    * Specialized software exists for good reasons.
+    * Boring Is a Feature

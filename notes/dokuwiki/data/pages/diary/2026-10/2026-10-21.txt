@@ -1,0 +1,27 @@
+==== 2026-10-21 ====
+reading journal:
+  * https://www.wsj.com/business/the-internet-told-them-owning-a-laundromat-was-easy-money-it-was-anything-but-2ca220c7?mod=hp_featst_pos5 - The Internet Told Them Owning a Laundromat Was Easy Money. It Was Anything But.
+    * https://archive.ph/zR2pX - The Internet Told Them Owning a Laundromat Was Easy Money. It Was Anything But.
+    * Fullerton, Calif.,
+    * how to evict the drug dealers in the bathroom
+    * the Coin Laundry Association
+    * We do kind of bristle at the thought that it’s somehow some magic business where you show up once a week and collect quarters and go home. That’s not what we see among those that are successful.
+    * there are about 30,000 laundromats in the U.S.
+    * Buying a small location costs around \$300,000, while larger, high-performing operations can go for up to \$3 million
+    * average profit margin is 24%
+    * a claw machine
+    * video-gambling terminal
+    * staff from 7 a.m. to 8:30 p.m.
+    * wiping dog hair out of a washer
+    * customer smoking in the bathroom
+    * Sam Cohen, makes videos about his misadventures after buying a laundromat in Old Bridge, N.J.
+      * the business has yet to break even, mostly due to unexpected repair costs
+      * a fun change from his previous gig as a software developer
+
+  * https://text.npr.org/g-s1-148305 - What if an AI bubble bursts — and that accelerates AI job losses?
+    * In 1978, the economist Charles Kindleberger published an influential book titled Manias, Panics, and Crashes: A History of Financial Crises.
+    * theoretical work of economist Hyman Minsky
+    * railroads collapse triggered "The Panic of 1873."
+      * The ensuing economic turmoil helped foment a populist uprising and the first major immigration crackdown in American history.
+    * just 42 AI-related companies accounted for around two-thirds of the S&P 500's stock price gains since early 2024
+    * Technology analyst Benedict Evans

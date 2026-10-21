@@ -1,0 +1,22 @@
+==== 2026-10-07 ====
+reading journal:
+  * https://www.bloomberg.com/news/articles/2026-10-07/student-lender-collapses-as-immigrant-crackdown-roils-loan-book?srnd=homepage-americas - Student Lender Collapses as Immigrant Crackdown Roils Loan Book - Bloomberg
+    * https://archive.is/wCC0t - Student Lender Collapses as Immigrant Crackdown Roils Loan Book
+    * Mpower
+      * business model essentially consisted of tapping so-called warehouse financing, including a credit line from Deutsche Bank AG, to fund student loans before bundling them into asset-backed securities sold to money managers. The proceeds were used to repay the facilities and free up capacity for new lending.
+      * founder and Chief Executive Officer Manu Smadja
+    * “student ambassadors,” some of whom had sizable social-media followings in Zimbabwe, to encourage prospective borrowers to finance their studies through Mpower
+    * Yeshiva University in New York, where many Mpower borrowers studied
+    * Deutsche Bank ultimately terminated the credit line Mpower was using to help fund its lending after a financial covenant was breached, and the company stopped originating new loans
+    * Mpower, now majority owned by Tilden Park and King Street after the financial lifeline they provided last year left them with an 85% stake, is deciding what to do with what remains of the business.
+    * Breheny, the chief legal officer
+    * negotiated transfer or creditor seizure
+
+  * https://www.wsj.com/personal-finance/the-volatile-finances-of-airline-pilots-americas-unpredictable-millionaires-cd403364 - The Volatile Finances of Airline Pilots, America’s Unpredictable Millionaires - WSJ
+    * Federal Aviation Administration’s mandatory retirement age for pilots is 65 years
+    * An average of about 4,300 airline pilots will reach that age each year through 2042, according to FAA data.
+    * ailments such as cardiac conditions or diabetes could permanently disqualify them from flying far earlier than age 65
+    * the Airbus A320, the smaller domestic workhorse over the widebody planes that fly internationally
+    * That meant lower pay but more preferential schedules and vacation days
+    * Pilots with seniority can make as much as \$100,000 in a month if they live near a hub, fly the biggest planes and can pick up a lot of flights that pay overtime rates due to weather-related events
+    * United, Delta Air Lines, American Airlines and Southwest Airlines now make 18% nonelective retirement contributions to pilot 401(k)s, with most offering cash-balance pension plans to absorb extra dollars after the 401(k) maximum is reached.

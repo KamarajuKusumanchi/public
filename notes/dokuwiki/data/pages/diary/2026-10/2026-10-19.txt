@@ -1,0 +1,5 @@
+==== 2026-10-19 ====
+reading journal:
+  * https://www.cnbc.com/2026/10/19/nyse-extends-options-trading-hours.html - NYSE extends options trading hours
+    * NYSE, which is owned and operated by the Intercontinental Exchange
+    * Kevin Tyrrell, chief product officer, NYSE

@@ -13,3 +13,5 @@
   * https://www.classtools.net/Venn/
     * Used it to make a Venn diagram on 2023-10-24
 
+==== rsvp websites ====
+  * https://www.gleeday.com/ - Gleeday: Free AI Party Invitations with RSVP Tracking
