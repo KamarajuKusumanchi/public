@@ -1,0 +1,15 @@
+==== 2026-11-02 ====
+reading journal:
+  * https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content - How Claude marks AI-generated content
+  * https://claude.com/check-files - Check if files were made with Claude
+
+  * https://treasurydirect.gov/savings-bonds/help-center/faqs/idme-faq/ - FAQs about ID.me
+    * TreasuryDirect Customer Support at 844-284-2676
+    * ID.me is a trusted identity verification partner for 22 federal government agencies and 50 state government agencies
+    * federal digital identity standards (NIST SP 800-63-4)
+    * FedRAMP Certification
+    * customers should sign in through TreasuryDirect.gov to link their ID.me Wallet to TreasuryDirect
+    * ID.me has different levels of security for different purposes
+    * If ID.me cannot verify your identity automatically, you will be given the option to complete your verification by a live video call with an ID.me “Trusted Referee” (video chat agent).
+    * entity accounts like businesses or trusts
+    * person in charge of the entity (such as the POA, manager or trustee)

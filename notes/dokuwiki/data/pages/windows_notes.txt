@@ -1,3 +1,9 @@
+===== Configuration =====
+==== multiple displays ====
+System -> Display -> Multiple displays -> Remember window locations based on monitor connection
+
+Recommended in https://superuser.com/a/1818617/679081
+
 ===== dummy =====
 ==== Fixed width fonts in outlook ====
 Use consolas or courier

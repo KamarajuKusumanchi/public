@@ -79,6 +79,8 @@ Ref:- https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3855830 - Alternatives
 
 ==== 2026-05-15 ====
   * https://www.nytimes.com/2026/04/25/your-money/fidelity-investments-fraud-alert.html - How a Systems Glitch at Fidelity Caused One Woman’s Savings to Disappear
+    * :Keep some form of physical evidence of your account and balances.
+
 
 ==== 2026-05-06 ====
   * PSA for Anki users... this remote is really handy. \\ https://www.amazon.com/dp/B0FKNF4GG3?th=1

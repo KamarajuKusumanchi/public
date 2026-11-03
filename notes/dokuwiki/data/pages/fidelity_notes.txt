@@ -248,3 +248,8 @@ You can also go there directly with https://research2.fidelity.com/pi/stock-scre
 
 sort stocks by "ESS from StarMine from Refinitiv" and look for the "Very Bullish" ones.
 
+==== billpay ====
+<WRAP group><WRAP column>
+^ payment date ^ delivery date ^
+| Fri 2026-10-30 11:52 pm | Tue 2026-11-03 |
+</WRAP></WRAP>

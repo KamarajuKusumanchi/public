@@ -1,0 +1,41 @@
+==== 2026-10-28 ====
+reading journal:
+  * https://www.wsj.com/business/airlines/boeing-to-fold-its-flying-taxi-venture-into-rival-archer-aviation-b43245d6 - Archer Aviation to Acquire Boeing’s Flying-Taxi Venture Wisk Aero - 2026-08-10
+    * Archer Aviation
+      * California based
+      * CEO: Adam Goldstein
+      * started in 2018
+    * Wisk Aero
+      * Boeing's flying-taxi venture
+      * started in 2019
+      * a joint venture between Boeing and Larry Page’s Kitty Hawk Corp.
+    * deal
+      * Archer Aviation to acquire Boeing's (Wisk Aero, air-traffic software provider SkyGrid,  drone maker Insitu)
+      * Wisk Aero's autonomous-flight technology will stay with Boeing
+      * Boeing gets
+        * 20% stake in Archer Aviation
+        * warrants in the flying-taxi company
+        * one director seat in Archer's board
+      * closing date: end of 2026
+    * Boeing
+      * CEO Kelly Ortberg
+    * Boeing last year sold parts of its digital aviation services businesses, including flight-planning provider Jeppesen, to private-equity firm Thoma Bravo for \$10.55 billion
+    * eVTOLs, or electric vertical takeoff and landing aircraft
+    * other startups doing flying taxis: Beta Technologies and Joby Aviation
+
+  * https://www.wsj.com/business/logistics/the-ups-man-review-the-secrets-of-moving-goods-162c43fb - ‘The UPS Man’ by Marc Levinson | Book Review - WSJ
+    * James E. Casey
+    * Marc Levinson’s “The UPS Man”
+    * Mr. Levinson’s books include “The Box” (2006), on the shipping container, and “The Great A&P” (2011), on the struggle between the low-price chain and small grocers.
+    * “The UPS Man” similarly explores radical innovations in the distribution ecosystem.
+    * Casey and a partner started American Messenger by borrowing \$100 from a family friend and setting up in the basement of a Seattle saloon.
+    * transformed American Messenger from a traditional messenger service into a different type of business, a delivery service
+    * the hub-and-spoke strategy that would define UPS
+    * Merchants Parcel Delivery
+    * United Parcel Service
+      * initial public offering in 1999
+    * regulatory carve-outs, which would prove essential to its success
+    * the company was happy to use regulation to squelch competitors
+    * operational and regulatory know-how
+    * Casey retired as chairman and chief executive in 1962
+    * UPS was organizationally sound and unusually good at the tricky last mile of delivery operations

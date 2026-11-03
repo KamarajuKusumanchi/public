@@ -1,0 +1,31 @@
+==== 2026-10-23 ====
+reading journal:
+  * https://malisper.me/an-algorithm-for-passing-programming-interviews/ - An Algorithm for Passing Programming Interviews - malisper.me
+    * Binary Search Trees
+    * If you need to solve a problem in O(1) time, it’s impossible to use a binary tree in the solution, because a binary tree will always take at least O(log n) time.
+    * In programming interviews, a linked list is primarily used as either a stack or queue
+    * Binary Trees are used when you need to keep your data in sorted order. This lets you quickly answer questions like how many elements fall into a given range or what is the Nth highest element in the tree.
+
+  * https://www.science.org/content/blog-post/things-i-won-t-work-dioxygen-difluoride - Things I Won't Work With: Dioxygen Difluoride | Science | AAAS
+    * dioxygen difluoride (FOOF)
+    * At seven hundred freaking degrees, fluorine starts to dissociate into monoatomic radicals, thereby losing its gentle and forgiving nature
+    * Being a high energy oxidizer, dioxygen difluoride reacted vigorously with organic compounds, even at temperatures close to its melting point
+    * national-security substances such as plutonium and neptunium hexafluoride
+    * the Hangzhou Sage Chemical Company
+
+  * https://en.wikipedia.org/wiki/Dioxygen_difluoride - Dioxygen difluoride
+
+  * https://www.theglobeandmail.com/news/national/time-to-lead/how-one-company-levels-the-pay-slope-of-executives-and-workers/article15472738/ - How one company levels the pay slope of executives and workers - 2013-11-16
+    * Lee Valley Tools
+      * founder: Leonard Lee
+        * born in rural Saskatchewan
+      * maker and retailer of woodworking and garden tools
+      * distributes a quarter of pretax profit to its staff of 850 each year
+      * never had layoffs and pays its executives no bonuses
+      * produces more than 800 types of tools, exports to 20 countries from Japan to South Africa and has 15 retail stores across Canada
+      * Robin Lee, who now oversees day-to-day operations
+      * its COO began as a warehouse worker
+    * stove kits
+    * Mr. Lee is now chairman
+      * He earns less than \$200,000 a year
+    * Grocery chain Whole Foods Corp. trumpets its ratio of CEO-to-average worker pay, which doesn't exceed 19:1

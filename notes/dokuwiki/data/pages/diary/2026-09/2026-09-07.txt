@@ -75,6 +75,7 @@ reading journal:
     * “splay tree,” a computer science term for a type of data structure
 
   * https://www.wsj.com/business/diamond-mines-are-closing-and-south-africans-have-few-alternatives-fa3b8cbf - Diamond Mines Are Closing and South Africans Have Few Alternatives
+    * tags | artifical diamonds
     * The average one-carat natural diamond fetches \$3,415, about 47% less than it did a decade ago.
     * The price of a one-carat lab-grown stone has plummeted 89% to \$595 over the same period.
     * De Beers

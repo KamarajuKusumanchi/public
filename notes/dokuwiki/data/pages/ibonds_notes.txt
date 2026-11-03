@@ -2,7 +2,7 @@
 
 Check out https://www.treasurydirect.gov/indiv/research/indepth/ibonds/res_ibonds.htm
 
-These I-bonds seem  like an interesting product: ~7% interest rate (but changes every 6 months); inflation protected; $10k investment limit per yer per ssn; only federal tax; no state tax; 1 year lockup; 3 month interest loss if withdrawn before 5 years.
+These I-bonds seem  like an interesting product: ~7% interest rate (but changes every 6 months); inflation protected; \$10k investment limit per year per ssn; only federal tax; no state tax; 1 year lockup; 3 month interest loss if withdrawn before 5 years.
 
 It seems like a good ROI with diversification benefits when mixed with other popular options like stocks, real estate.
 
@@ -52,3 +52,5 @@ Ref:- https://www.barrons.com/articles/i-bond-interest-rate-cbe5a38?mod=hp_LEAD_
   * https://www.treasurydirect.gov/indiv/research/indepth/ebonds/res_e_bonds.htm - info on EE bonds
 
   * https://www.bogleheads.org/wiki/I_savings_bonds#How_interest_is_calculated
+
+  * https://treasurydirect.gov/indiv/help/treasurydirect-help/user-guide/121-130/#id-user-guide-126-152727 - User Guide 126 - Learn More About Linked Accounts

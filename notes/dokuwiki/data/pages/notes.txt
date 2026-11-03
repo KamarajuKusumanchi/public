@@ -366,6 +366,7 @@
   * [[curl_cffi notes]]
   * [[maven notes]]
   * [[notebook journal]]
+  * [[netflix notes]]
 
 ==== by date ====
   * [[reading journal 2024]]

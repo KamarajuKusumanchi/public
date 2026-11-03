@@ -1,0 +1,18 @@
+==== 2026-10-30 ====
+reading journal:
+  * https://www.who.int/news-room/fact-sheets/detail/dementia - Dementia
+    * Dementia is a condition that affects memory, thinking and the ability to perform daily activities
+    * Alzheimer disease is the most common form of dementia
+    * Other forms include vascular dementia, dementia with Lewy bodies (abnormal deposits of protein inside nerve cells), and a group of diseases that contribute to frontotemporal dementia (degeneration of the frontal lobe of the brain).
+    * Cholinesterase inhibitors like donepezil are used to treat Alzheimer disease
+    * NMDA receptor antagonists like memantine are used for severe Alzheimer disease and vascular dementia
+    * Selective serotonin reuptake inhibitors (SSRIs)
+    * medicines like haloperidol and risperidone
+    * the Global Dementia Observatory (GDO), a data portal
+    * the GDO Knowledge Exchange Platform, which is a repository of good practices examples in the area of dementia
+
+  * https://www.theatlantic.com/health/archive/2023/03/dementia-caregiver-imposter-delusion-paranoia/673308/ - The Crafty Logic That Accompanies Dementia - The Atlantic
+    * the “left-brain interpreter” is an unconscious process responsible for sweeping inconsistencies and confusion under the rug
+    * Epinephrine, a synthetic hormone that narrows blood vessels, can produce anxiety, shakiness, and sweating
+
+  * https://www.kadoa.com/companies/insights/google-search-below-half - Google Search Is Less Than 50% of Alphabet's Revenue for the First Time Ever

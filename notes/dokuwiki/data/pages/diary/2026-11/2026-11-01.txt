@@ -1,0 +1,24 @@
+==== 2026-11-01 ====
+reading journal:
+  * https://www.bloomberg.com/features/2026-india-options-market-boom-bust-sebi/ - How India Built and Broke the World’s Biggest Options Market - 2026-09-17
+    * Gangapur
+    * syrupy Mewad ice cream
+    * e-commerce company Meesho
+    * theta decay
+    * a typical salaried employee in India makes about 290,000 rupees a year
+    * In 2023, Indian investors traded 85 billion options contracts
+    * Discount brokers such as Zerodha, Groww and Angel One
+    * Kotak Mahindra Bank Ltd.’s brokerage arm Kotak Neo
+    * Ultrashort-dated weekly index options, which let traders bet on the market’s direction over just a few days
+    * flask of chai
+    * Nifty 50, India’s benchmark stock index
+    * Nifty Bank, a gauge of the country’s largest lenders
+    * selling “at-the-money straddles”
+    * India had become the world’s largest equity options market by contracts traded, accounting for roughly 84% of global volume
+    * Mondays belonged to the Nifty Midcap Select, a basket of liquid midsize companies
+    * Tuesdays brought the FinNifty, which tracks financial firms
+    * Wednesdays were for Nifty Bank
+    * The flagship Nifty 50 expired on Thursdays, before the Sensex, the BSE’s benchmark of 30 blue-chip stocks, closed out the week on Fridays
+    * 9 out of 10 individual traders in futures and options were losing money, at an average of about 128,000 rupees a year
+    * 2024 then-SEBI chief Madhabi Puri Buch
+    * Jane Street appealed SEBI’s action to the Securities Appellate Tribunal

@@ -46,6 +46,8 @@ http://jsomers.net/ - contains all of his work.
 
   * Angel Au-Yeung writes submarine articles for Blackrock. \\ See for eaxmple: <nowiki>https://www.wsj.com/articles/this-powerful-blackrock-team-has-the-ear-of-governments-and-megabanks-11666235717?mod=hp_lead_pos10</nowiki> . \\ Ignore articles written by him/her.
 
+  * https://www.theatlantic.com/science/archive/2025/08/alchemy-gold-nuclear-fusion-marathon/683811/ - An Unusual Way to End Up With a Whole Lot of Gold - by Tom Bartlett
+    * :The article does not have any details on what the breakthrough here is. Just because someone wrote up a paper does not make it commercially viable. It is probably a PR article where the startup is trying to raise money.
 ==== sensational headlines ====
   * Megan Cassella: [sensational headlines, low information density]. Examples: <nowiki>https://www.barrons.com/amp/articles/fed-balance-sheet-5a9bdb18</nowiki>. The headline of the article is "The Fed’s Balance Sheet Held Steady This Week. Why It Matters." The article did not explain why it matters.
 

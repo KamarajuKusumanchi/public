@@ -77,6 +77,8 @@ Policy:
   * UAE - iShares MSCI UAE ETF
 \\
   * BWET - Breakwave Tanker Shipping ETF
+\\
+  * FTEC - Fidelity MSCI Information Technology Index ETF
 
 ==== home builders and related industries ====
   * XHB - SPDR S&P Homebuilders ETF
