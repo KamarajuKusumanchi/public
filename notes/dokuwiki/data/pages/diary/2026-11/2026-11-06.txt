@@ -1,0 +1,34 @@
+==== 2026-11-06 ====
+reading journal:
+  * https://www.wsj.com/finance/investing/hedge-funds-dump-positions-and-cut-staff-as-selloff-deepens-7eb14493?mod=WSJ_home_mediumtopper_pos_4 - Exclusive | Hedge Funds Dump Positions and Cut Staff as Selloff Deepens - WSJ
+    * Samlyn Capital
+      * AUM: \$7 billion
+      * lost about 5% this year through October
+    * Engineers Gate
+      * AUM: \$4 billion firm
+      * launched by Glenn Dubin
+        * stepped away from in 2020
+      * run by co-founder Greg Eisner
+      * down in the mid-single digits through October
+    * Mike Daylamani
+    * Dan Loeb, founder of Third Point
+    * Arini Capital Management
+      * massively cut its debt holdings in recent weeks due to margin calls
+    * Lone Pine Capital
+      * lost 7.5% before fees for the year through October.
+      * AUM: \$19 billion as of September.
+    * Walleye Capital
+      * multistrategy fund
+
+  * https://www.wsj.com/world/middle-east/to-cross-the-red-sea-shippers-email-houthi-rebels-read-their-inbox-5ecace40 - To Cross the Red Sea, Shippers Email Houthi Rebels. Read Their Inbox.
+
+  * https://www.theatlantic.com/technology/2026/09/instinct-ai-personal-assistant-credit-card/688607/ - It’s All Fun and Games Until You Give AI Your Credit Card - The Atlantic
+    * a new bot called Instinct is outperforming the AI giants
+    * Instinct lets people ask for help with all kinds of tasks by texting the bot directly through iMessage or WhatsApp
+    * the company is reportedly seeking \$1 billion in new funds
+    * similar tool called OpenClaw
+    * Once you create an account, the bot can hook up to your credit cards and all kinds of digital services, including Slack, Google Workspace, and 1Password
+    * quiche Lorraine
+    * Instinct lost him more than \$200 after it prematurely canceled his flight
+    * Resy account
+    * Shinn, the Instinct founder

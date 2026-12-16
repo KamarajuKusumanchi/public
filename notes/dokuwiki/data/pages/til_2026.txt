@@ -3,6 +3,11 @@
 
 ===== 2026 =====
 
+==== 2026-11-03 ====
+TIL that Google’s first orbital data center is in orbit as of October 1st, 2026.
+
+Ref:- https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-prototype/ - Google's Project Suncatcher prototype satellite is in orbit.
+
 ==== 2026-10-23 ====
 TIL about Lee Valley Tools Ltd. It is a family-owned Canadian business specializing in tools and gifts for woodworking and gardening.
 

@@ -1,0 +1,15 @@
+==== 2026-11-17 ====
+reading journal:
+  * https://sg.finance.yahoo.com/news/nvidia-can-replace-jensen-huang-but-not-the-handshakes-behind-its-chips-chart-of-the-day-141658786.html - Nvidia can replace Jensen Huang, but not the handshakes behind its chips
+    * Vera Rubin rack
+      * Nvidia's newest AI system
+    * One Vera Rubin NVL72 rack
+      * 1.3 million parts
+      * 18 computer trays, 9 NVLink switch trays, power shelves
+      * supply chain is twice the size of Blackwell's
+      * 150+ Taiwan partners, plus memory from SK Hynix, Samsung and Micron
+      * (72 GPUs, 36 CPUs) from TSMC
+    * \$279 billion in supply and capacity commitments as of July 2026
+    * Arm CEO Rene Haas
+    * :Key man risk is like cholesterol. You have to take care of it while things are going well.
+    * :Also, compare the succession plans at places like Berkshire and Costco. They groom their next CEO candidates for decades.

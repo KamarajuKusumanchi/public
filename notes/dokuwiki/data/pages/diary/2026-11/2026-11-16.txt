@@ -1,0 +1,8 @@
+==== 2026-11-16 ====
+reading journal:
+  * https://apnews.com/article/bank-outage-chase-wells-fargo-truist-50fee2693c22f597fa6ca51a97ef2cda - Technical issue at JPMorgan Chase triggers online banking delays
+    * Zelle is owned by Arizona-based Early Warning Services, which in turn is owned by financial institutions including Bank of America, Capital One, JPMorgan Chase, PNC Bank, Truist, U.S. Bank and Wells Fargo
+
+  * https://apnews.com/article/united-airlines-outage-5a5e5f75bb07f11ffb8750901f0076ff - United Airlines says it has a widespread system outage | AP News
+    * Chicago-based United
+    * The app combines live air traffic control radio feeds with real-time visual aircraft tracking

@@ -1,0 +1,14 @@
+==== 2026-11-12 ====
+reading journal:
+  * https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Declares-30-Special-Cash-Dividend-and-Reauthorizes-Stock-Repurchase-Program/default.aspx - Costco Wholesale Corporation Declares $30 Special Cash Dividend and Reauthorizes Stock Repurchase Program - 2026-11-10
+    * :Seems a bit aggressive. <WRAP group><WRAP column>
+
+^ announcement year          ^ 2023     ^ 2026     ^
+| special dividend per share | \$15     | \$30      |
+| total payment              | \$6.7 bn | \$13.3 bn |
+| buybacks authorized        | \$4 bn   | \$4 bn    |
+| shares repurchased         | \$3.1 bn | n/a       |
+</WRAP></WRAP>
+    * Ref:-
+      * https://investor.costco.com/news/news-details/2023/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2024-Operating-Results-And-Announces-A-Special-Cash-Dividend-Of-15-Per-Share/default.aspx
+      * https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Declares-30-Special-Cash-Dividend-and-Reauthorizes-Stock-Repurchase-Program/default.aspx

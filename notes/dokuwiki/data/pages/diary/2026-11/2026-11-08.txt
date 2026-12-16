@@ -1,0 +1,27 @@
+==== 2026-11-08 ====
+reading journal:
+  * https://www.axios.com/2026/11/05/jensen-huang-nvidia-congress-china - Nvidia CEO called in by lawmakers over ties to alleged Chinese spy
+    * Alice Huang
+
+  * https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-jensen-huang-summoned-by-congress-over-chinese-espionage-concerns/ - Nvidia CEO Jensen Huang summoned by Congress over Chinese espionage concerns - Ars Technica
+    * Alice Huang, an executive at Megaspeed, a Singapore-based cloud company that has bought billions of dollars of Nvidia’s chips
+    * defensive briefing
+    * Megaspeed, founded in 2023 as a spin-off from a Chinese gaming company
+    * Wally Liaw, a co-founder of Supermicro
+
+  * https://nypost.com/2026/10/29/business/alleged-chinese-spy-had-close-relationship-with-nvidia-boss-jensen-huang-report/ - Alleged Chinese spy had 'close relationship' with Nvidia boss Jensen Huang: report
+    * quaffed whiskey
+    * Megaspeed operates as a middleman, purchasing Nvidia chips through the US arm of Inspur, a Chinese server manufacturer, and renting computing power from its Southeast Asian data centers to Chinese companies
+    * President Trump was briefed on the intelligence findings roughly a year ago but chose not to take action
+
+  * https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors - Statement from NVIDIA Board of Directors
+
+  * https://www.nytimes.com/2026/10/29/us/politics/nvidia-china-jensen-huang-trump.html - Nvidia Chief, Jensen Huang, Is Seen as Target of Chinese Spy Plot - The New York Times
+    * Alice Huang or Huang Le, a Chinese citizen
+    * Roughly a year ago, Mr. Trump was briefed about the intelligence findings, which have not been previously reported, and chose not to do anything with the information
+
+  * https://www.worksinprogress.news/p/links-in-progress-what-are-children - What are children for? - by Boom
+    * the Japanese island of Tokunoshima
+    * that getting married after falling pregnant is normal and not stigmatized – that could be an important part of the story behind the island’s higher fertility
+    * South Korea has awarded civilian service medals to two mothers for each having 13 children
+      * https://www.straitstimes.com/asia/east-asia/south-korea-honours-two-women-who-gave-birth-to-13-children-each-with-civil-merit-medals - South Korea honours 2 women who gave birth to 13 children each with Civil Merit Medals

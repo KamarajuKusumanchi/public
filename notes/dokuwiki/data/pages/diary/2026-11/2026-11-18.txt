@@ -1,0 +1,25 @@
+==== 2026-11-18 ====
+reading journal:
+  * https://www.bloomberg.com/graphics/2026-us-china-bike-tariffs/ - Trump’s Tariffs Undermine His Goal to Bring Manufacturing Back to the US - 2026-09-22
+    * article title: A $5,000 Bike Shows Why It’s Hard to Build in America
+    * :US increased tariffs on China. Manufacturing moved to Cambodia. It did not come back to US.
+    * Virginia’s Blue Ridge Mountains
+    * Lauf Cycles
+      * plant in Harrisonburg
+      * the Icelandic company
+    * threading chains through drivetrains
+    * former newspaper printing hall
+    * US tariffs on imported bicycles run as high as 48.5%
+    * Lauf’s signature shock-absorbing fork
+    * In most cases there are no US-made replacements available
+    * competitor brands - Specialized, Trek
+    * lower labor costs in Cambodia and Vietnam
+    * No current American supplier can make Lauf’s carbon-fiber fork and frame
+    * Lauf produced ~3,000 bikes last year
+    * Lauf’s popular Seigla gravel bike — a type of bicycle ideal for handling both paved and unpaved roads
+    * companies such as Huffy, Murray and Schwinn
+    * higher end brands Trek and Cannondale
+    * China’s XDS has been a major manufacturer for US brands for decades
+      * international label - X-LAB
+    * Bikes built in Cambodia still face a 21% tariff, but that’s less than half the 48.5% levy imposed on Chinese-made bicycles. As a result, Cambodia is now the biggest supplier to the US bike market by value, while China’s share of imports fell to 25.9% last year, from 40.4% in 2024.
+    * America is the world’s biggest market for gravel bikes

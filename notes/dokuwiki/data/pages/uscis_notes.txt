@@ -1,5 +1,7 @@
 ==== links I came across ====
+  * https://egov.uscis.gov/ - to check case status
+  * https://www.uscis.gov/tools/meet-emma-our-virtual-assistant - emma
+
   * https://www.uscis.gov/sites/default/files/document/data/net_backlog_frontlog_fy23_q4.pdf
     * Released on Jan 11, 2024
     * Ref: https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data
-

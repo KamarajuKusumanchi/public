@@ -1,0 +1,6 @@
+==== 2026-11-04 ====
+reading journal:
+  * https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/ - Learn about Google’s Project Suncatcher to put ML infrastructure in space
+    * Transporter-18 rideshare mission with SpaceX
+    * the physical stress of spaceflight
+    * the radiation and thermal extremes of space

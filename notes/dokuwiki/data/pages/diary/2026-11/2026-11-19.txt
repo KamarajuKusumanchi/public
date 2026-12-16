@@ -1,0 +1,45 @@
+==== 2026-11-19 ====
+reading journal:
+  * https://www.wsj.com/tech/ai/palo-alto-networks-to-buy-ai-startup-applied-compute-for-4-5-billion-39193611 - Palo Alto Networks to Buy AI-Startup Applied Compute for \$4.5 Billion
+    * Palo Alto Networks (ticker: PANW) to acquire Applied Compute
+      * \$4.5 billion
+      * all-stock deal
+    * Applied Compute
+      * SF based AI startup
+    * Palo Alto Networks
+      * a cybersecurity company
+      * market value of \$270 billion
+    * investors: Elad Gil, Kleiner Perkins, Lux Capital, Hanabi Capital
+    * Yash Patil
+      * Co-founder and Chief Executive of Applied Compute
+  * https://www.cnbc.com/2026/11/18/intel-first-18a-foundry-customer.html - Intel signs first external customer for advanced 18A chips
+    * Intel CEO Lip-Bu Tan
+    * 18A chips
+    * TomorrowX Summit in Austin, Texas
+    * The U.S. government took a 10% stake in Intel in August 2025, and Nvidia followed with a \$5 billion investment
+    * "advanced packaging" step of the chipmaking process
+      * where individual chips are packaged together and connected to the larger system.
+      * Intel is the leader
+    * Microsoft is Intel's first publicly named customer for its most advanced packaging technology, known as EMIB
+
+  * https://www.wsj.com/business/energy-oil/google-embraces-geothermal-technology-to-vaporize-rock-for-clean-power-dbd66d05 - Exclusive | Google Embraces Geothermal Technology to Vaporize Rock for Clean Power - WSJ
+    * Quaise Energy
+      * Geothermal startup
+      * based in Houston
+      * CEO: Carlos Araque
+    * tapping in to rock with temperatures greater than 572 degrees Fahrenheit
+    * gyrotron - essentially a giant microwave - that beams millimeter waves capable of vaporizing rock to reach 3 miles
+    * Google signed a power deal with geothermal company Fervo Energy earlier this year
+
+  * https://www.wsj.com/finance/wall-street-pledged-to-mobilize-500-billion-for-nvidiabut-hasnt-put-up-a-dime-1e41f276 - Exclusive | Wall Street Pledged to Mobilize \$500 Billion for Nvidia—but Hasn’t Put Up a Dime - WSJ
+    * Broadcom, one of Nvidia’s main rivals
+    * Apollo, Blackstone, BlackRock, Brookfield, Goldman Sachs and KKR
+    * Goldman’s David Solomon, Blackstone’s Jonathan Gray
+    * Nvidia had begun to rein in the backstops and guarantees it uses to grease lending
+    * providing credit backstops
+    * residual-value guarantee
+
+  * https://www.bloomberg.com/news/articles/2026-11-19/anthropic-ipo-said-to-give-nothing-to-most-institutional-buyers - Anthropic IPO Allocates Nothing to Most Institutional Orders
+    * diluted market value at IPO
+      * Anthropic: \$1.5 trillion
+      * SpaceX: \$1.8 trillion
