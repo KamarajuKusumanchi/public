@@ -282,6 +282,30 @@ traceback.print_stack()
   * [[get urls in a url]]
   * [[find depth]]
 
+===== which package =====
+
+==== Read and write parquet files ====
+
+pyarrow
+
+Links
+  * Documentation - https://arrow.apache.org/docs/python/
+  * Source code - https://github.com/apache/arrow.
+
+Notes:
+  * No support for avro.
+
+==== Read and write avro files ====
+
+fastavro
+
+Links
+  * Documentation - https://fastavro.readthedocs.io/
+  * Source code - https://github.com/fastavro/fastavro
+
+Notes:
+  * faster
+
 ===== difference between =====
 ==== os.getenv vs. os.environ.get ====
 What is the difference between os.getenv vs os.environ.get?

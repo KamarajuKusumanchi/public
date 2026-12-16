@@ -1,6 +1,14 @@
 ===== 2026 =====
 
 
+==== 2026-11-13 ====
+  * https://text.npr.org/nx-s1-6029408 - Why is Google cutting off Search from AI-free schools? Here are some theories
+
+==== 2026-11-03 ====
+  * Starting from Oct 28, 2026, TreasuryDirect account holders have to login via ID.me . The previous login process does not work anymore.
+    * Ref:- https://treasurydirect.gov/savings-bonds/help-center/faqs/idme-faq/ - FAQs about ID.me
+
+
 ==== 2026-10-06 ====
   * https://ir.questdiagnostics.com/press-releases/press-release-details/2026/Quest-Diagnostics-to-Offer-FDA-Cleared-Roche-pTau217-Blood-Test-to-Assess-Alzheimers-Disease-Pathology/default.aspx - Quest Diagnostics to Offer FDA-Cleared Roche pTau217 Blood Test to Assess Alzheimer's Disease Pathology
     * :Roche came up with a blood test to help diagnose Alzheimer's. Currently this is done by costly or invasive procedures such as positron emission tomography-computed tomography (PET-CT) scan and cerebrospinal fluid (CSF). Quest will be offering this test from Q4 2026 onwards.

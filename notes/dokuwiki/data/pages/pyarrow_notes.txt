@@ -1,2 +1,20 @@
+==== arrow flight support ====
+  * If you are getting it from PyPi, use the pyarrow package.
+  * If you are getting it from conda-forge, use the pyarrow-all package.
+
+Ref:
+  * https://arrow.apache.org/docs/python/install.html#differences-between-conda-forge-packages
+    * has a table that shows which packages have which components
+
+==== important links ====
+  * PyPI - https://pypi.org/project/pyarrow/
+  * Documentation - https://arrow.apache.org/docs/python/
+  * Apache Arrow Project - https://arrow.apache.org/
+  * Release history - https://pypi.org/project/pyarrow/#history
+  * source code - https://github.com/apache/arrow
+
+==== Wes McKinney ====
+  * http://wesmckinney.com/blog/python-hdfs-interfaces/ - Blog post - compares performance of different drivers.
+
 ==== links I came across ====
   * https://arrow.apache.org/docs/python/generated/pyarrow.fs.copy_files.html - pyarrow.fs.copy_files

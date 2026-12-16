@@ -17,3 +17,6 @@ links I came across:-
 ==== packages I came across ====
   * https://pypi.org/project/autocommand/ - autocommand
     * A library to automatically generate and run simple argparse parsers from function signatures.
+
+  * https://pypi.org/project/pypdf/ - pypdf
+    * A pure-python PDF library capable of splitting, merging, cropping, and transforming PDF files

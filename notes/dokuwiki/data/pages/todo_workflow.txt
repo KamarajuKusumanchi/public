@@ -1,0 +1,51 @@
+tags | todo workflow
+
+This page describes how I manage my todo items. The setup is continuously evolving to fit my needs. It is not a perfect system but it works for me. Any suggestions to improve it, no matter how small you think they are, are most welcome.
+
+A new task goes in the book first.
+
+<code>
+2026-12-03
+[ ] Pay JCPL bill
+</code>
+
+If the task is done, I mark it as [x].
+
+If the task is to be postponed, I mark it as [->] and copy it to the end. Sometimes, I also use [mm/dd] to record where the task is moved to.
+
+If I do not want to do the task anymore, I strike out the text of the task.
+
+A task is actioned if it contains markers such as [x], [->], [mm/dd] or if the text is struck out.
+
+If all the tasks in a page are actioned, I tear out the page.
+
+Once in a while, there is a task that is low priority and has no due date. I move such things to a file called todo_no_due_date.txt which is tracked in a github repo. Such tasks are marked [↑].
+
+The github repo is private since it can contain personal information.
+
+If a task is to be moved from git repo to book, I simply copy the task into the book and delete it in the repo. Since git tracks history, I can always recover it back if necessary.
+
+Recurring tasks are tracked in google calendar. It sends reminders via email. When you see the email and decide to action on it, it goes in the book.
+
+So at any time, the book contains the active tasks, git holds the parked tasks (backlog), google calendar holds the recurring and future-dated tasks.
+
+Contents of the file todo_no_due_date.txt might look like
+
+<code>
+-------------------------------------------------------------------------------
+Policy:-
+1) Finish the todos with due dates first before looking at any entries in this file.
+2) Since the entries in this file have no due date, they are of least priority.
+3) More important ones go at the top. Less important ones go at the bottom.
+4) Use tags such as (added, today, last seen) as needed.
+-------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------
+added | 2022-06-18
+last seen | 2023-08-15
+[ ] Setup a Calibre server
+-------------------------------------------------------------------------------
+</code>
+
+After tearing out a page in the book, I review todo_no_due_date.txt to pick a couple of new tasks.
+I copy them into the book and delete them from the file. This will ensure that the backlog does not pile up.
