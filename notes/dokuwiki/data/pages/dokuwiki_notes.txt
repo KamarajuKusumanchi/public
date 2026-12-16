@@ -252,3 +252,6 @@ tags | quote list
     * baz
 
 Use this in https://www.kamaraju.xyz/dk/diary/2025-12/2025-12-13
+
+==== type up arrow symbol ====
+Alt code: Hold Alt and type 24 on the numeric keypad (not the top-row numbers), then release. This gives ↑.

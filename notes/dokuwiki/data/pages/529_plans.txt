@@ -19,4 +19,18 @@
   * Cost of Attendance (COA) – Student Aid Index (SAI) = Financial Need
     * You can’t receive more need-based aid than the amount of your financial need.
 
+==== Fidelity 529 vs NJ 529 ====
+  * Fidelity 529 plan
+    * Unique College Investing Plan
+  * NJ 529 plan
+    * NJBEST 529 College Savings Plan
 
+To compare the two, go to https://tools.inviteeducation.com/tools/five_twenty_nine_table?client_id=235 (which redirects to https://v3.inviteeducation.com/tools/five_twenty_nine_table/235/ ) -> Residency = New Jersey
+
+My notes:
+  * Contributions -> Maximum contribution
+    * {Unique College Investing Plan: \$650,580, NJBEST 529 College Savings Plan: \$525,000}
+  * Other Features -> Does State Exclude Value of the account for State Financial Aid Purposes?
+    * {Unique College Investing Plan: No, NJBEST 529 College Savings Plan: "Yes, by state regulation."}
+
+I got the above link from https://www.fidelity.com/529-plans/overview -> "Want to compare the plan for the state you or the beneficiary lives in to the UNIQUE Plan? Use the comparison tool."

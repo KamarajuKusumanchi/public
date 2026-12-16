@@ -367,6 +367,8 @@
   * [[maven notes]]
   * [[notebook journal]]
   * [[netflix notes]]
+  * [[scam phone numbers]]
+  * [[brokerage accounts]]
 
 ==== by date ====
   * [[reading journal 2024]]

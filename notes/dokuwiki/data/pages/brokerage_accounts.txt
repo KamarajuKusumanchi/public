@@ -1,0 +1,7 @@
+==== suggested workflow ====
+  * Download the statements every month.
+  * Keep the pdf files in your own private storage (google drive, dropbox etc.,).
+  * Cross check every transaction in the statements.
+  * Enable money transfer lockdown (Fidelity provides this. Not sure about other brokers).
+  * Check paper mail every week. All important account configuration changes are communicated through paper mail.
+  * Keep your address up to date with the immigration agency (ex:- USCIS)

@@ -79,6 +79,8 @@ Policy:
   * BWET - Breakwave Tanker Shipping ETF
 \\
   * FTEC - Fidelity MSCI Information Technology Index ETF
+\\
+  * NCLD - Roundhill Neocloud ETF
 
 ==== home builders and related industries ====
   * XHB - SPDR S&P Homebuilders ETF

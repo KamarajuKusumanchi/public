@@ -253,3 +253,17 @@ sort stocks by "ESS from StarMine from Refinitiv" and look for the "Very Bullish
 ^ payment date ^ delivery date ^
 | Fri 2026-10-30 11:52 pm | Tue 2026-11-03 |
 </WRAP></WRAP>
+
+==== brokeragelink account ====
+To create it
+
+https://netbenefits.fidelity.com/ -> login -> Accounts & Benefits -> Manage investments -> BROKERAGELINK tab
+
+Notes:
+  * BrokerageLink is a feature of Fidelity's workplace retirement plans
+  * It is offered with several account types - 401k, 403b, 457b, employer-sponsored plans
+  * This feature is sometimes called "self-directed brokerage window"
+  * Not available for individual IRAs. But you do not need one anyway.
+  * question to ask: "does the plan offer a self-directed brokerage window" or "brokerage option?"
+  * Fidelity : BrokerageLink :: Schwab : Personal Choice Retirement Account (PCRA) aka Schwab Self Directed Brokerage Account :: Vanguard : Brokerage Option (Vanguard Brokerage Services)
+  * {Fidelity, Schwab} -> record keepers

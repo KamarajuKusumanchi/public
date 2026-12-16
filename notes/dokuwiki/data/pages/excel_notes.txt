@@ -126,3 +126,15 @@ The @ symbol that precedes the column name of a table represents “this row”.
 See "Using Formulas in Tables" section of [[http://apprize.info/microsoft/excel_9/10.html | Excel 2016 Bible]] which explains this syntax.
 
 {{tag>["columnar operations"]}}
+
+===== troubleshooting =====
+==== excel does not launch ====
+Issue:
+
+When I launch excel (from the start menu or by double clicking on a file) , it is getting stuck.
+
+Solution:
+
+Launch excel in safe mode.
+
+Win+r -> excel.exe /safe

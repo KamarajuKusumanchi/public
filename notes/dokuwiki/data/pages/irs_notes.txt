@@ -34,3 +34,7 @@ Ref:- https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-ta
 | 2023 | 17,000 | https://www.irs.gov/pub/irs-prior/i709--2023.pdf |
 | 2024 | 18,000 | https://www.irs.gov/pub/irs-prior/i709--2024.pdf |
 | 2025 | 19,000 | https://www.irs.gov/pub/irs-prior/i709--2025.pdf |
+| 2026 | 19,000 | https://www.irs.gov/pub/irs-prior/i709--2026.pdf |
+
+See also:-
+  * https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-gift-taxes -> How many annual exclusions are available? (updated December 2026) -> has a table for 2011 through 2027.

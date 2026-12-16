@@ -1,13 +1,44 @@
-==== custom notes ====
-  * When reading articles on the web, I make two types of notes - highlights, (custom notes, thoughts, analysis).
-  * I use "Super Simple Highlighter" extension of chrome to convert the highlights into bullet points.
-  * custom notes are prefixed with ':' to distinguish them from actual highlight.
-
-Example:
-  * Highlighted text from source
-  * : My custom note or analysis
+tags | storing notes
 
 ==== note categories ====
   * reading journal
   * video journal
   * flotsam - debris I picked up along the way, no commitment
+
+==== capturing notes ====
+  * When reading articles on the web, I make two types of notes - highlights, (custom notes, thoughts, analysis).
+  * I use "Super Simple Highlighter" extension of chrome to convert the highlights into bullet points.
+  * I use Clip2Wiki (https://github.com/KamarajuKusumanchi/rutils/blob/master/tools/clip2wiki.html) to convert the bullet points to dokuwiki markup.
+
+==== custom notes ====
+  * custom notes are prefixed with ':' to distinguish them from actual highlight.
+
+Example:
+<code>
+  * Highlighted text from source
+  * : My custom note or analysis
+  * : my own observation
+</code>
+
+==== multiple urls for the same page ====
+Prefix the list item with "=" . For example
+<code>
+  * url1 - title
+    * = url2
+</code>
+
+For example
+<code>
+  * https://archive.is/5HiHl#selection-1359.56-1359.160 - In Buffett’s Will, Friends, Family—and a CNBC Anchor - WSJ
+    * = https://www.wsj.com/business/buffetts-will-leaves-millions-to-friends-familyand-a-cnbc-anchor-f26b9bc1
+</code>
+
+==== capture meta data ====
+To capture meta data such as article publish date, author etc., use
+<code>
+  * @ YYYY-MM-DD by foo
+</code>
+For example
+<code>
+  * @ 2026-12-15 by Jane Doe, John Smith
+</code>

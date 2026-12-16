@@ -31,6 +31,13 @@ or
 
   chrome://settings/startupUrls -> Manage on startup pages -> Pages to open on startup -> check "Continue where you left off"
 
+
+==== disable notifications ====
+
+  * <nowiki>chrome://settings or Menu -> Settings</nowiki> \\ <nowiki> -> Show advanced settings -> Privacy -> Content settings -></nowiki>
+    * Location -> "Do not allow any site to track your physical location"
+    * Notifications -> "Do not allow any site to show notifications"
+
 ==== disable video auto play ====
 
   * Disable automatic playing of videos on facebook.com using [[https://chrome.google.com/webstore/detail/disable-html5-autoplay/efdhoaajjjgckpbkoglidkeendpkolai?hl=en|this extension]]. Once the extension is installed, hide the icon in the toolbar by right clicking on it -> select "Hide in Chrome menu".
