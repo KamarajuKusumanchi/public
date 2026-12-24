@@ -1,0 +1,46 @@
+==== 2026-12-23 ====
+reading journal:
+  * https://www.wsj.com/real-estate/a-road-to-foreclosure-how-the-immigration-crackdown-is-sinking-landlords-17c176a2?mod=hp_lead_pos10 - How the Immigration Crackdown Is Sinking Landlords With Empty Units and Falling Rents - WSJ
+    * San Antonio
+    * real-estate investment firm LYND
+    * apartment industry has a \$1.8 trillion debt hole
+    * Atrium Data, which tracks commercial real-estate debt
+    * Comunidad Partners, a real-estate firm that largely invests in the Sunbelt
+    * real-estate firm Lion Real Estate Group
+    * Harvard University’s Joint Center for Housing Studies
+    * developers overbuilt apartments during the pandemic in Sunbelt cities
+    * foreclosures and receiverships
+    * San Antonio Apartment Association
+  * https://www.wsj.com/business/american-made-monopoly-game-tariffs-china-e9a06e68 - The ‘Colossal Headache’ of Building a Made-in-America Monopoly Game - WSJ
+    * @ 2026-09-28
+    * WS Game Company
+      * produces high-end versions of classic games, from Chess & Checkers to The Game of Life
+      * For 25 years, all of the games had been made in China
+      * family-run company
+      * sells about one million high-end games a year.
+      * Based in Manchester-by-the-Sea, Mass.,
+      * has 25 employees.
+      * typically prices games at four to six times production costs to provide a profit for each party in the supply chain.
+    * games for the likes of Restoration Hardware and Pottery Barn
+    * the tray used to hold game parts
+    * director of new business development
+    * In China, unlike the U.S., many factories specialize in things like intricately sliced, painted and printed wooden parts and other detailed components, and factories are closer together.
+    * Hasbro, the toy company that owns or licenses the rights to hundreds of games
+    * coffee tables, accent tables and pub tables with built-in versions of Scrabble or Monopoly
+    * Restoration Hardware, the furniture retailer
+    * Monopoly, Scrabble and Clue
+    * Trump raised tariffs on Chinese imports to 145% last year
+    * The magnets are inserted by hand in China, a step that was too costly to replicate in US.
+    * China, where factories are often more sophisticated and often vertically integrated
+    * Card boxes fell by the wayside because they cost about \$5 each in the U.S. versus pennies per box in China.
+    * game manufacturer Cartamundi Group, the only traditional game maker with a U.S. factory
+    * Cartamundi is based in Belgium, but operates a factory the size of 20 football fields in East Longmeadow, Mass., that once belonged to Hasbro.
+    * The Game of Life, Candy Land and other Hasbro bestsellers
+    * Pioneer Packaging
+      * uses plastic treated in a special way known as flocking that creates a velvety feel
+      * typically works with food, medical and industrial supply companies, creating disposable trays made of materials such as polystyrene or polyvinyl chloride
+      * based in Chicopee, Mass.,
+      * specializes in custom orders
+    * WS Game sells its Chinese-made Vintage Bookshelf editions of the Monopoly for \$45. The 100% made in America version is \$80.
+
+

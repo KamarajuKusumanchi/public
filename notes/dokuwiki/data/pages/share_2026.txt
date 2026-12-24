@@ -1,6 +1,33 @@
 ===== 2026 =====
 
 
+==== 2026-12-23 ====
+  * https://www.snexplores.org/article/what-is-chirality - Explainer: What is chirality?
+
+==== 2026-12-22 ====
+  * https://xkcd.com/3338/ - Internet Friends
+
+==== 2026-12-20 ====
+
+There is a company called "Sakai Chemical Industry Co" in Japan. They have been around for 108 years.
+They started out making safe face powder for geisha makeup and are experts in ultra-fine powders.
+Due to their expertise in barium titanate, a critical chemical compound needed to make MLCCs (multilayer ceramic capacitors) used in AI servers, they have become a linchpin in the AI supply chain.
+
+Their electronics materials segment profit rose 22% last quarter and they think demand will last through at least 2027.
+
+What blew me away is the statement.
+
+> Despite high demand and insufficient capacity, the company has no plans to raise prices of its MLCC particles beyond what's required to cover higher input costs,
+
+I can see how this company survived for 108 years.
+
+Ref:-
+  * https://archive.is/oZz73 - From Geisha Face Paint to Servers, Sakai Chemical Emerges as AI Linchpin - 2026-09-24
+
+
+==== 2026-12-17 ====
+  * https://ourworldindata.org/data-insights/the-us-and-eu-have-sharply-reduced-emissions-of-sulfur-dioxide-one-of-the-main-causes-of-acid-rain - The US and EU have sharply reduced emissions of sulfur dioxide, one of the main causes of acid rain
+
 ==== 2026-11-13 ====
   * https://text.npr.org/nx-s1-6029408 - Why is Google cutting off Search from AI-free schools? Here are some theories
 

@@ -196,6 +196,7 @@ Notes:
   * On 2026-08-03, Bloomberg did not work with 4.3.0.5. I upgraded to 4.4.1.4. It started working after the upgrade.
   * On 2026-08-12, WSJ did not work with 4.4.1.6. I upgraded to 4.4.2.2. It started working after the upgrade.
   * On 2026-10-28, Barrons did not work with 4.4.6.0. I upgraded to 4.4.8.1. Still facing the same issue.
+  * On 2026-12-16, Barrons did not work with 4.4.8.1. I upgraded to 4.5.1.6. Still facing the same issue.
 
 ==== Install bypass paywalls clean ====
 Note: Asof 2025-11-08, https://gitlab.com/magnolia1234/bypass-paywalls-chrome-clean is not working. The work around is to use https://gitflic.ru/project/magnolia1234/bypass-paywalls-chrome-clean instead. Instructions are in https://www.kamaraju.xyz/dk/chrome_notes#install_bypass_paywalls_chrome_clean_from_gitflicru . I am keeping these instructions for reference.

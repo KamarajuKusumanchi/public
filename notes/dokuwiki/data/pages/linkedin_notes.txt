@@ -3,3 +3,9 @@
   * paste the url of linkedin post
     * You can get this by clicking on ''...'' -> ''copy link to post''
   * Download -> click the three vertical dots -> Download
+
+==== annoyances ====
+  * [2026-12-23] Is there a way to turn off posts from people that are not your direct contacts in the linkedin feed? Ideally, I just want to see posts made by my contacts. But I see posts from head hunters, posts liked by my contacts etc.,
+
+==== wishlist ====
+  * [2026-12-23] There does not seem to be any alternative to linkedin. Wish someone builds one with a better feed.

@@ -1,0 +1,5 @@
+==== three-letter language code (ISO 639) ====
+  * https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes - List of ISO 639 language codes
+    * has language codes for english, telugu, tamil etc.,
+  * https://www.iso.org/iso-639-language-code - ISO 639 Language code
+    * Official but useless. It gives an intro about the standard but does not provide the list of language codes.

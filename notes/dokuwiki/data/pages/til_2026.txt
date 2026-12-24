@@ -3,6 +3,11 @@
 
 ===== 2026 =====
 
+==== 2026-12-23 ====
+TIL that the DNA molecule is chiral. The common form of DNA is B-DNA which is right handed. There is a rarer form called Z-DNA which is left-handed.
+
+Ref:- https://sandwalk.blogspot.com/2015/03/on-handedness-of-dna.html - Sandwalk: On the handedness of DNA
+
 ==== 2026-11-03 ====
 TIL that Google’s first orbital data center is in orbit as of October 1st, 2026.
 

@@ -1,0 +1,3 @@
+==== 2026-12-16 ====
+  * I am having trouble downloading pdf statements from NJNG. \\ It has not been working for me since 2026-12-07. \\ I called the customer service and they emailed me a copy of the statement. \\ There is a no announcement on their website that this functionality is broken. \\ I am putting it here in case there are others in the same boat.
+

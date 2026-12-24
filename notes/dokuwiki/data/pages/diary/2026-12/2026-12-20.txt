@@ -1,0 +1,34 @@
+==== 2026-12-20 ====
+reading journal
+  * https://archive.is/dRArj#selection-2247.114-2247.148 - EV Sales Are Booming in Europe With Gasoline at \$10 a Gallon - Bloomberg
+    * @ 2026-09-24
+    * the European Automobile Manufacturers’ Association
+    * Stellantis NV’s Citroën brand
+    * Parisians
+      * : the people who live in Paris, not necessarily born there.
+    * comparison website Verivox
+    * more affordable models like Renault SA’s Twingo E-Tech city car and Skoda Elroq compact SUV
+    * Ford Motor Co.’s Capri long-range EV crossover can travel more than 600 km on a single charge, on a par with Volvo Car AB’s mid-range EX60
+    * Opel-maker Stellantis
+    * BYD Co.’s budget city EV Dolphin Surf
+    * Giorgia Meloni - Prime Minister of Italy
+    * the “yellow vest” protests in 2018
+
+  * https://www.bloomberg.com/news/articles/2026-09-27/from-geisha-face-paint-to-servers-sakai-chemical-emerges-as-ai-linchpin - From Geisha Face Paint to Servers, Sakai Chemical Emerges as AI Linchpin - Bloomberg
+    * @ 2026-09-27
+    * = https://archive.is/oZz73
+    * Sakai Chemical Industry Co.
+      * century-old expertise in producing fine powders for face makeup used by geisha
+      * Osaka-based company
+      * provides raw materials for capacitors necessary in AI data centers
+      * spent decades perfecting the production of ultra-fine and uniform particles
+      * President Toshiyuki Yagura
+      * 108-year-old company
+      * started out by supplying high-purity zinc oxide as a safe alternative to the white lead historically used in the iconic makeup of geisha and kabuki entertainers
+    * safe, lead-free base material for traditional Japanese face powders
+    * multilayer ceramic capacitor (MLCC)
+    * Murata Manufacturing Co. and Taiyo Yuden Co.
+    * barium titanate, a critical chemical compound needed to make MLCCs
+    * High-end capacitors used in AI servers need to be made from ultra-fine, uniform and high-purity barium titanate particles
+    * Despite high demand and insufficient capacity, the company has no plans to raise prices of its MLCC particles beyond what’s required to cover higher input costs
+      * : Wow!

@@ -3,3 +3,9 @@
 In Acrobat reader, a menu pops up whenever something is highlighted. You can disable this by
 
 Edit -> Preferences -> General -> Show quick actions on text selection -> uncheck
+
+===== dummy =====
+==== link navigation ====
+  * go back: alt + left
+  * go forward: alt + right
+  * View -> Page Navigation -> Previous View / Next View
