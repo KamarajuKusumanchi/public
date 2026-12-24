@@ -365,6 +365,37 @@ Out[12]:
 See also:
   * https://stackoverflow.com/questions/45901018/convert-pandas-series-of-lists-to-dataframe
 
+==== Create a dataframe from two series ====
+
+To import the series as rows
+
+<code>
+>>> import pandas as pd
+>>> import numpy as np
+>>> s1 = pd.Series([1, 2, 3, 5, 8, 9, 0, np.nan, 7, np.nan]); s2 = pd.Series([0, 1, 2, 3, 4, 5, 6, 8, np.nan, np.nan])
+>>> pd.DataFrame([s1, s2])
+     0    1    2    3    4    5    6    7    8   9
+0  1.0  2.0  3.0  5.0  8.0  9.0  0.0  NaN  7.0 NaN
+1  0.0  1.0  2.0  3.0  4.0  5.0  6.0  8.0  NaN NaN
+</code>
+
+To import them as columns
+
+<code>
+>>> pd.DataFrame({'s1': s1, 's2': s2})
+    s1   s2
+0  1.0  0.0
+1  2.0  1.0
+2  3.0  2.0
+3  5.0  3.0
+4  8.0  4.0
+5  9.0  5.0
+6  0.0  6.0
+7  NaN  8.0
+8  7.0  NaN
+9  NaN  NaN
+</code>
+
 ==== Create a dataframe from a bunch of variables ====
 <code>
 import pandas as pd
